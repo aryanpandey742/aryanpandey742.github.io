@@ -27,7 +27,7 @@ document.addEventListener("click", function (e) {
     var found = false;
     views.forEach(function (v) { var on = v.id === "v-" + id; v.hidden = !on; if (on) found = true; });
     if (!found) { id = "all"; views.forEach(function (v) { v.hidden = v.id !== "v-all"; }); }
-    links.forEach(function (a) { a.classList.toggle("is-active", a.dataset.view === id); });
+    links.forEach(function (a) { a.classList.toggle("is-active", !a.dataset.jump && a.dataset.view === id); });
     if (scroll) { var r = document.querySelector(".rlay"); window.scrollTo({ top: r.getBoundingClientRect().top + window.scrollY - 90, behavior: "smooth" }); }
   }
 
@@ -35,8 +35,10 @@ document.addEventListener("click", function (e) {
     a.addEventListener("click", function (e) {
       e.preventDefault();
       if (box && box.value) { box.value = ""; filter(); }
-      history.replaceState(null, "", "#" + a.dataset.view);
-      show(a.dataset.view, true);
+      var jump = a.dataset.jump;
+      history.replaceState(null, "", "#" + (jump || a.dataset.view));
+      show(a.dataset.view, !jump);
+      if (jump) { var h = document.getElementById(jump); if (h) window.scrollTo({ top: h.getBoundingClientRect().top + window.scrollY - 90, behavior: "smooth" }); }
     });
   });
 
@@ -59,7 +61,9 @@ document.addEventListener("click", function (e) {
   }
   if (box) box.addEventListener("input", filter);
 
-  show((location.hash || "#all").slice(1), false);
+  var hv = (location.hash || "#all").slice(1);
+  if (hv.indexOf("all-") === 0) { show("all", false); var hh = document.getElementById(hv); if (hh) setTimeout(function () { window.scrollTo({ top: hh.getBoundingClientRect().top + window.scrollY - 90 }); }, 50); }
+  else show(hv, false);
 })();
 </script>
 
