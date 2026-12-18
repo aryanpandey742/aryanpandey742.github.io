@@ -14,4 +14,41 @@ document.addEventListener("click", function (e) {
 <!-- Support for MathJax -->
 <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script>
 
+<!-- Research page: simple client-side filter over the already-rendered papers -->
+<script>
+(function () {
+  var box = document.getElementById("rsearch");
+  if (!box) return;
+  var countEl = document.getElementById("rsearch-count");
+  var topics = document.querySelectorAll("section.topic");
+
+  function run() {
+    var q = box.value.trim().toLowerCase();
+    var total = 0, shown = 0;
+    topics.forEach(function (topic) {
+      var anyInTopic = false;
+      var statusHeadings = topic.querySelectorAll("h3.status");
+      statusHeadings.forEach(function (h) { h.dataset.anyShown = "0"; });
+      topic.querySelectorAll(".paper").forEach(function (paper) {
+        total++;
+        var match = !q || paper.textContent.toLowerCase().indexOf(q) !== -1;
+        paper.style.display = match ? "" : "none";
+        if (match) {
+          shown++; anyInTopic = true;
+          var h = paper.previousElementSibling;
+          while (h && !h.classList.contains("status")) h = h.previousElementSibling;
+          if (h) h.dataset.anyShown = "1";
+        }
+      });
+      statusHeadings.forEach(function (h) { h.style.display = h.dataset.anyShown === "1" ? "" : "none"; });
+      topic.style.display = anyInTopic || !q ? "" : "none";
+      var h2 = topic.querySelector("h2");
+      if (h2) h2.style.display = anyInTopic || !q ? "" : "none";
+    });
+    countEl.textContent = q ? (shown + " of " + total + " papers") : "";
+  }
+  box.addEventListener("input", run);
+})();
+</script>
+
 <!-- end custom footer snippets -->

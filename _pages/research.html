@@ -8,6 +8,11 @@ classes: wide
 {% include base_path %}
 <p class="lead">Papers by topic. Within each topic they are grouped into publications, working papers, work in progress and chapters, newest first. A paper can appear under more than one topic.</p>
 
+<div class="rsearch-wrap">
+  <input type="search" id="rsearch" placeholder="Search papers, coauthors, journals…" aria-label="Search papers">
+  <span id="rsearch-count"></span>
+</div>
+
 <div class="rlay">
   <nav class="rside" aria-label="Topics">
     {% assign groups = site.data.topic_groups %}

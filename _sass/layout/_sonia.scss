@@ -114,8 +114,15 @@ h3.status { font-family: var(--sb-sans); font-size: 13px; font-weight: 600; colo
   .rside { position: static; max-height: none; }
 }
 
-// The Research page has no author sidebar, so it shouldn't reserve the
-// sidebar's gutter on the right like other archive pages do; make it full width.
+// Pages marked "classes: wide" in their front matter (no author sidebar)
+// shouldn't reserve the sidebar's gutter on the right; make them full width.
 @media screen and (min-width: 925px) {
-  .archive:has(.rlay) { width: 100% !important; margin-left: 0 !important; float: none !important; }
+  .archive.wide { width: 100% !important; margin-left: 0 !important; float: none !important; }
 }
+
+.feature__sub { font: 600 13px/1 var(--sb-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--sb-accent); border: 0; margin: 1.6em 0 1em; padding: 0; }
+
+.rsearch-wrap { display: flex; align-items: center; gap: 12px; margin: 18px 0 6px; }
+.rsearch-wrap input[type="search"] { flex: 1; max-width: 420px; padding: 10px 14px; border: 1px solid var(--global-border-color); border-radius: 6px; font: 15px var(--sb-sans); }
+.rsearch-wrap input[type="search"]:focus { outline: 2px solid var(--sb-accent); outline-offset: 1px; }
+#rsearch-count { font: 13px var(--sb-sans); color: var(--sb-muted); white-space: nowrap; }
