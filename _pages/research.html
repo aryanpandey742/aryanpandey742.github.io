@@ -15,6 +15,8 @@ classes: wide
 
 <div class="rlay">
   <nav class="rside" aria-label="Topics">
+    <div class="rside__grp">Everything</div>
+    <a href="#all">All papers</a>
     {% assign groups = site.data.topic_groups %}
     {% for g in groups %}
       <div class="rside__grp">{{ g }}</div>
@@ -23,6 +25,18 @@ classes: wide
   </nav>
   <div>
     {% assign sorted = site.publications | sort: "date" | reverse %}
+    <section class="topic" id="all">
+      <h2>All papers</h2>
+      {% for c in site.publication_category %}
+        {% assign shown = false %}
+        {% for p in sorted %}
+          {% if p.category == c[0] %}
+            {% unless shown %}<h3 class="status">{{ c[1].title }}</h3>{% assign shown = true %}{% endunless %}
+            {% include paper.html paper=p %}
+          {% endif %}
+        {% endfor %}
+      {% endfor %}
+    </section>
     {% for t in site.data.topics %}
       <section class="topic" id="{{ t[0] }}">
         <h2>{{ t[1].name }}</h2>
