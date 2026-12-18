@@ -18,7 +18,7 @@ classes: wide
   <nav class="rside" aria-label="Research navigation">
     <a href="#all" class="rside__all" data-view="all">All papers <span>{{ sorted | size }}</span></a>
     <div class="rside__sub">
-      {% for c in site.publication_category %}{% assign n = sorted | where: "category", c[0] | size %}<a href="#all-{{ c[0] }}" data-view="all" data-jump="all-{{ c[0] }}">{{ c[1].title }} <span>{{ n }}</span></a>{% endfor %}
+      {% for c in site.publication_category %}{% assign n = sorted | where: "category", c[0] | size %}<a href="#all-{{ c[0] }}" data-view="all" data-jump="all-{{ c[0] }}">{{ c[1].title }} <span>({{ n }})</span></a>{% endfor %}
     </div>
     <div class="rside__head">Topics</div>
     {% for g in site.data.topic_groups %}
