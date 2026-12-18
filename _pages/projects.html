@@ -1,0 +1,25 @@
+---
+layout: archive
+title: "Projects & grants"
+permalink: /projects/
+author_profile: true
+---
+{% include base_path %}
+<p class="lead">Over twenty years I have been PI or Co-I on research awards worth about £52 million, including ESRC centre grants, the ERC, NIH and the Gates Foundation.</p>
+
+<div class="feature">
+  <h2>The economics of violence against women</h2>
+  <p>European Research Council Advanced Grant, €2.5m, 2021–2026 · Principal Investigator</p>
+  <p>The project produces causal evidence on reporting systems, justice institutions, behaviour change and women's political mobilisation, using natural experiments, field and lab experiments, and administrative data. Projects cover workplace sexual harassment and domestic violence in Europe, the Americas and India.</p>
+  <h3>Papers from the project</h3>
+  {% assign sorted = site.publications | sort: "date" | reverse %}
+  {% for p in sorted %}{% if p.topics contains "vaw" and p.year >= 2021 %}{% include paper.html paper=p %}{% endif %}{% endfor %}
+</div>
+
+<h2>Selected grants</h2>
+<table class="dtable">
+  <thead><tr><th>Period</th><th>Project</th><th>Funder</th><th>Role</th><th>Award</th></tr></thead>
+  <tbody>
+  {% for g in site.data.grants %}<tr><td class="num">{{ g.period }}</td><td>{{ g.project }}</td><td>{{ g.funder }}</td><td>{{ g.role }}</td><td>{{ g.amount }}</td></tr>{% endfor %}
+  </tbody>
+</table>

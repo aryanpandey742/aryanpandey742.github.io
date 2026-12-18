@@ -1,0 +1,115 @@
+/* ==========================================================================
+   SONIA BHALOTRA: teal-and-white design layered on Academic Pages.
+   Change --sb-accent to restyle the whole site.
+   ========================================================================== */
+:root {
+  --sb-accent: #0b5d63;
+  --sb-accent-2: #e8f1f1;
+  --sb-tint: #f3f7f7;
+  --sb-hot: #b4231a;
+  --sb-muted: #5b6270;
+  --sb-line: #e3e6ea;
+  --sb-display: "Cormorant Garamond", "Libre Caslon Text", Georgia, serif;
+  --sb-serif: "Libre Caslon Text", Georgia, serif;
+  --sb-sans: "Inter", -apple-system, "Segoe UI", Arial, sans-serif;
+}
+html[data-theme="dark"] {
+  --sb-accent: #4fb3b9; --sb-accent-2: #1d3436; --sb-tint: #182224; --sb-muted: #a7b0b5; --sb-line: #2c3a3c;
+}
+
+html { font-size: 16px; }
+body { font-family: var(--sb-sans); }
+h1, h2, h3, .page__title, .archive__subtitle { font-family: var(--sb-serif); font-weight: 400; }
+.page__title { font-size: 2.4em; }
+.archive h2, .page__content h2 { border-bottom: 0; }
+.muted { color: var(--sb-muted); font-size: .85em; }
+.lead { font-size: 1.1em; color: var(--sb-muted); max-width: 70ch; }
+
+/* Top menu */
+.masthead { border-bottom: 1px solid var(--sb-line); }
+.masthead__menu-item--lg a { font-family: var(--sb-display) !important; font-weight: 600 !important; font-size: 1.45em !important; color: var(--global-text-color) !important; }
+.greedy-nav a { font-family: var(--sb-sans); }
+.greedy-nav .visible-links a:before { background: var(--sb-accent); }
+.masthead__menu-item.selected a { color: var(--sb-accent); }
+
+/* Sidebar */
+.author__name { font-family: var(--sb-display); font-size: 1.5em; font-weight: 600; }
+.author__avatar img { border-radius: 6px; }
+
+/* ---------- Home ---------- */
+.hero { background: #0b5d63; color: #fff; margin-top: 0; }
+.hero__in { max-width: 1180px; margin: auto; padding: 64px 20px; display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 48px; align-items: center; }
+.hero__name { font-family: var(--sb-display); font-weight: 500; font-size: clamp(44px, 6.5vw, 72px); line-height: 1; margin: 0 0 .15em; color: #fff; }
+.hero__role { font-family: var(--sb-display); font-style: italic; font-weight: 500; font-size: clamp(20px, 2.4vw, 25px); margin: 0 0 1.3em; }
+.hero__role span { display: block; font: 15px var(--sb-sans); font-style: normal; opacity: .85; margin-top: 4px; }
+.hero p { max-width: 62ch; font-size: 17px; line-height: 1.6; }
+.hero a { color: #fff; }
+.hero__photo img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 6px; border: 1px solid rgba(255,255,255,.35); }
+.hero__links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.hbtn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid #fff; border-radius: 4px; text-decoration: none; font-size: 15px; font-weight: 500; color: #fff !important; }
+.hbtn--solid { background: #fff; color: #0b5d63 !important; }
+.wrap { max-width: 1180px; margin: auto; padding: 0 20px; }
+.wrap section { padding: 8px 0 32px; }
+.wrap h2 { font-family: var(--sb-serif); font-weight: 400; font-size: 32px; margin: 1.4em 0 .4em; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); border-bottom: 1px solid var(--sb-line); }
+.stat { padding: 28px 20px; border-right: 1px solid var(--sb-line); text-decoration: none; color: var(--global-text-color) !important; }
+.stat:last-child { border-right: 0; }
+.stat b { display: block; font-family: var(--sb-serif); font-weight: 400; font-size: 44px; color: var(--sb-accent); line-height: 1; }
+.stat span { color: var(--sb-muted); font-size: 14px; }
+.stat:hover { background: var(--sb-tint); }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.card { border: 1px solid var(--sb-line); border-radius: 6px; padding: 20px; }
+.card h3 { margin-top: 0; font-family: var(--sb-serif); font-weight: 400; }
+.news li { margin-bottom: .5em; }
+.news b { color: var(--sb-accent); }
+
+/* ---------- One paper ---------- */
+.paper { padding: 16px 0; border-bottom: 1px solid var(--sb-line); font-size: 16px; }
+.paper:last-child { border-bottom: 0; }
+.paper__title { font-weight: 600; font-size: 16.5px; line-height: 1.4; }
+.paper__title a { color: var(--global-text-color); text-decoration: none; }
+.paper__title a:hover { color: var(--sb-accent); text-decoration: underline; }
+.paper__authors { color: var(--sb-muted); font-size: 15px; }
+.paper__venue { font-style: italic; font-size: 15px; }
+.tag { display: inline-block; font-size: 12.5px; font-weight: 600; padding: 2px 8px; border-radius: 3px; margin-left: 6px; vertical-align: 2px; background: var(--sb-accent-2); color: var(--sb-accent); }
+.tag--new { background: var(--sb-hot); color: #fff; }
+.paper__chips { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 6px; }
+.chip, .pbtn, .hbtn, .stat, .rside a, .page__content .btn { text-decoration: none !important; }
+.chip { font-size: 12.5px; color: var(--sb-muted) !important; border: 1px solid var(--sb-line); border-radius: 999px; padding: 1px 9px; text-decoration: none; }
+.chip:hover { border-color: var(--sb-accent); color: var(--sb-accent) !important; }
+.paper__links { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.pbtn { font-size: 13px; text-decoration: none; padding: 3px 10px; border: 1px solid var(--sb-accent); border-radius: 3px; color: var(--sb-accent) !important; }
+.pbtn:hover { background: var(--sb-accent); color: #fff !important; }
+.pbtn--ghost { border-style: dashed; border-color: var(--sb-line); color: var(--sb-muted) !important; }
+.absbtn { font: 500 13px var(--sb-sans); color: #fff; background: var(--sb-accent); border: 1px solid var(--sb-accent); border-radius: 3px; padding: 3px 10px; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; }
+.absbtn::after { content: ""; width: 6px; height: 6px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); transition: transform .2s; }
+.absbtn[aria-expanded="true"]::after { transform: rotate(-135deg) translate(-1px, -1px); }
+.abstext { margin: 12px 0 4px; padding: 14px 18px; border-left: 3px solid var(--sb-accent); background: var(--sb-tint); font-size: 15px; max-width: 78ch; }
+@media (prefers-reduced-motion: reduce) { .absbtn::after { transition: none; } }
+
+/* ---------- Research page ---------- */
+.rlay { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 40px; margin-top: 16px; }
+.rside { position: sticky; top: 90px; align-self: start; max-height: calc(100vh - 110px); overflow: auto; font-size: 15px; }
+.rside__grp { font-size: 12.5px; font-weight: 600; color: var(--sb-muted); margin: 16px 0 4px; }
+.rside a { display: block; padding: 6px 10px; border-radius: 4px; color: var(--global-text-color); text-decoration: none; }
+.rside a:hover { background: var(--sb-tint); color: var(--sb-accent); }
+.topic { scroll-margin-top: 90px; padding-bottom: 24px; }
+.topic h2 { font-size: 30px; border-bottom: 2px solid var(--global-text-color) !important; padding-bottom: 8px; margin-top: 1em; }
+h3.status { font-family: var(--sb-sans); font-size: 13px; font-weight: 600; color: var(--sb-accent); margin: 18px 0 0; }
+.status-h { scroll-margin-top: 90px; border-bottom: 2px solid var(--global-text-color) !important; padding-bottom: 6px; }
+.status-h small { font: 14px var(--sb-sans); color: var(--sb-muted); }
+
+/* ---------- Tables, projects, talks ---------- */
+.dtable { width: 100%; font-size: 15px; display: table; }
+.dtable th { text-align: left; font-size: 13px; color: var(--sb-muted); border-bottom: 2px solid var(--global-text-color); }
+.dtable td { border-bottom: 1px solid var(--sb-line); vertical-align: top; }
+.dtable td.num { white-space: nowrap; color: var(--sb-accent); font-weight: 600; }
+.feature { background: var(--sb-tint); border-left: 4px solid var(--sb-accent); padding: 8px 24px 16px; margin: 24px 0; }
+.year { font-family: var(--sb-serif); font-size: 22px; color: var(--sb-accent); margin: 24px 0 4px; }
+
+@media (max-width: 860px) {
+  .hero__in { grid-template-columns: 1fr; }
+  .hero__photo { max-width: 180px; }
+  .rlay { grid-template-columns: 1fr; }
+  .rside { position: static; max-height: none; }
+}

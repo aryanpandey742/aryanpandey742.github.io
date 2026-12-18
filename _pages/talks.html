@@ -1,0 +1,25 @@
+---
+layout: archive
+title: "Talks & media"
+permalink: /talks/
+author_profile: true
+---
+{% include base_path %}
+<h2>Blogs, briefs and videos</h2>
+<table class="dtable">
+  <thead><tr><th>Date</th><th>Piece</th><th>Outlet</th></tr></thead>
+  <tbody>
+  {% for b in site.data.media %}<tr><td class="num">{{ b.date }}</td><td><a href="{{ b.url }}">{{ b.title }}</a></td><td>{{ b.outlet }}</td></tr>{% endfor %}
+  </tbody>
+</table>
+
+<h2>Invited keynotes</h2>
+{% assign talks = site.talks | sort: "date" | reverse %}
+{% assign years = talks | map: "date" | map: "year" %}
+{% assign prev = "" %}
+{% for t in talks %}
+  {% assign y = t.date | date: "%Y" %}
+  {% if y != prev %}{% unless prev == "" %}</tbody></table>{% endunless %}<div class="year">{{ y }}</div><table class="dtable"><tbody>{% assign prev = y %}{% endif %}
+  <tr><td class="num" style="width:70px">{{ t.date | date: "%b" }}</td><td>{{ t.title }}</td><td class="muted">{{ t.location }}</td></tr>
+{% endfor %}
+</tbody></table>

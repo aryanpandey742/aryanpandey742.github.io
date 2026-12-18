@@ -1,0 +1,70 @@
+---
+layout: default
+---
+{% include base_path %}
+{% assign pubs = site.publications %}
+<div class="hero">
+  <div class="hero__in">
+    <div>
+      <h1 class="hero__name">{{ site.author.name }}</h1>
+      <p class="hero__role">Professor of Economics, University of Warwick<span>Fellow of the British Academy</span></p>
+      {{ content }}
+      <div class="hero__links">
+        <a class="hbtn hbtn--solid" href="{{ site.author.cv }}">Download CV</a>
+        <a class="hbtn" href="{{ site.author.googlescholar }}">Google Scholar</a>
+        <a class="hbtn" href="{{ site.author.repec }}">RePEc</a>
+        <a class="hbtn" href="{{ site.author.iza }}">IZA</a>
+        <a class="hbtn" href="{{ site.author.uri }}">Warwick</a>
+        <a class="hbtn" href="mailto:{{ site.author.email }}">Email</a>
+      </div>
+    </div>
+    <div class="hero__photo"><img src="{{ base_path }}/images/profile.png" alt="{{ site.author.name }}"></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="stats">
+    {% for c in site.publication_category %}
+      {% assign n = pubs | where: "category", c[0] | size %}
+      <a class="stat" href="{{ base_path }}/publications/#{{ c[0] }}"><b>{{ n }}</b><span>{{ c[1].title }}</span></a>
+    {% endfor %}
+    <a class="stat" href="{{ base_path }}/research/"><b>{{ site.data.topics | size }}</b><span>Research topics</span></a>
+  </div>
+
+  <section>
+    <h2>Recent highlights</h2>
+    <p class="lead">New and recently published work. The full list, by topic and status, is on the <a href="{{ base_path }}/research/">Research</a> page.</p>
+    {% assign hl = pubs | where: "highlight", true | sort: "date" | reverse %}
+    {% for p in hl %}{% include paper.html paper=p %}{% endfor %}
+  </section>
+
+  <section>
+    <h2>Research areas</h2>
+    <div class="grid2">
+      {% assign groups = site.data.topic_groups %}
+      {% for g in groups %}
+        <div class="card"><h3>{{ g }}</h3>
+        {% for t in site.data.topics %}{% if t[1].group == g %}
+          {% assign n = 0 %}{% for p in pubs %}{% if p.topics contains t[0] %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+          <div><a href="{{ base_path }}/research/#{{ t[0] }}">{{ t[1].name }}</a> <span class="muted">({{ n }})</span></div>
+        {% endif %}{% endfor %}
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="grid2">
+    <div>
+      <h2>News &amp; honours</h2>
+      <ul class="news">
+        {% for n in site.data.news %}<li><b>{{ n.date }}</b> · {{ n.text }}</li>{% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h2>Positions</h2>
+      <ul class="news">
+        {% for n in site.data.positions %}<li>{{ n }}</li>{% endfor %}
+      </ul>
+    </div>
+  </section>
+</div>

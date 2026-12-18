@@ -1,0 +1,12 @@
+# The menu across the top of every page. Reorder or rename here.
+main:
+  - title: "Research"
+    url: /research/
+  - title: "Publications"
+    url: /publications/
+  - title: "Projects & grants"
+    url: /projects/
+  - title: "Talks & media"
+    url: /talks/
+  - title: "CV"
+    url: /cv/

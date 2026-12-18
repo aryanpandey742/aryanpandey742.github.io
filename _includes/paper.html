@@ -1,0 +1,15 @@
+{% comment %} One paper, always in the same format. Used on Home, Research and Publications. {% endcomment %}
+{% include base_path %}
+{% assign p = include.paper %}
+<div class="paper">
+  <div class="paper__title"><a href="{{ base_path }}{{ p.url }}">{{ p.title }}</a>{% if p.status_note %}<span class="tag{% if p.status_note == 'NEW' %} tag--new{% endif %}">{{ p.status_note }}</span>{% endif %}</div>
+  {% if p.coauthors != "" %}<div class="paper__authors">with {{ p.coauthors }}</div>{% endif %}
+  <div class="paper__venue">{% if p.venue != "" %}{{ p.venue }}{% if p.category != "progress" %}, {% endif %}{% endif %}{% if p.category != "progress" %}{{ p.year }}{% endif %}</div>
+  <div class="paper__chips">{% for k in p.topics %}<a class="chip" href="{{ base_path }}/research/#{{ k }}">{{ site.data.topics[k].name }}</a>{% endfor %}</div>
+  <div class="paper__links">
+    {% if p.abstract %}<button type="button" class="absbtn" aria-expanded="false">Abstract</button>{% endif %}
+    {% for l in p.links %}<a class="pbtn" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
+    {% if p.category != "progress" %}<a class="pbtn pbtn--ghost" href="https://scholar.google.com/scholar?q=%22{{ p.title | url_encode }}%22+Bhalotra">Find paper</a>{% endif %}
+  </div>
+  {% if p.abstract %}<p class="abstext" hidden>{{ p.abstract }}</p>{% endif %}
+</div>

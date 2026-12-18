@@ -1,0 +1,38 @@
+---
+layout: archive
+title: "Research"
+permalink: /research/
+author_profile: false
+classes: wide
+---
+{% include base_path %}
+<p class="lead">Papers by topic. Within each topic they are grouped into publications, working papers, work in progress and chapters, newest first. A paper can appear under more than one topic.</p>
+
+<div class="rlay">
+  <nav class="rside" aria-label="Topics">
+    {% assign groups = site.data.topic_groups %}
+    {% for g in groups %}
+      <div class="rside__grp">{{ g }}</div>
+      {% for t in site.data.topics %}{% if t[1].group == g %}<a href="#{{ t[0] }}">{{ t[1].name }}</a>{% endif %}{% endfor %}
+    {% endfor %}
+    <div class="rside__grp">Everything</div>
+    <a href="{{ base_path }}/publications/">Full list by status</a>
+  </nav>
+  <div>
+    {% assign sorted = site.publications | sort: "date" | reverse %}
+    {% for t in site.data.topics %}
+      <section class="topic" id="{{ t[0] }}">
+        <h2>{{ t[1].name }}</h2>
+        {% for c in site.publication_category %}
+          {% assign shown = false %}
+          {% for p in sorted %}
+            {% if p.category == c[0] and p.topics contains t[0] %}
+              {% unless shown %}<h3 class="status">{{ c[1].title }}</h3>{% assign shown = true %}{% endunless %}
+              {% include paper.html paper=p %}
+            {% endif %}
+          {% endfor %}
+        {% endfor %}
+      </section>
+    {% endfor %}
+  </div>
+</div>

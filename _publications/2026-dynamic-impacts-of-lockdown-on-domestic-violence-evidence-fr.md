@@ -1,0 +1,17 @@
+---
+title: 'Dynamic impacts of lockdown on domestic violence: Evidence from multiple policy shifts in Chile'
+collection: publications
+category: published
+permalink: /publication/dynamic-impacts-of-lockdown-on-domestic-violence-evidence-fr
+date: 2026-06-01 23:54:00
+venue: 'Review of Economics and Statistics'
+coauthors: 'E Britto, D Clarke, P Larroulet, F Pino'
+year: 2026
+topics: [vaw]
+links:
+  - label: 'Economics Observatory'
+    url: 'https://www.economicsobservatory.com/what-are-effects-lockdown-and-recession-domestic-violence'
+citation: 'S Bhalotra, E Britto, D Clarke, P Larroulet, F Pino (2026). "Dynamic impacts of lockdown on domestic violence: Evidence from multiple policy shifts in Chile." <i>Review of Economics and Statistics</i>.'
+---
+
+

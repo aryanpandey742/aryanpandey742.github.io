@@ -1,0 +1,17 @@
+<!-- start custom footer snippets -->
+
+<!-- Abstract buttons: open and close the abstract under a paper -->
+<script>
+document.addEventListener("click", function (e) {
+  var b = e.target.closest(".absbtn"); if (!b) return;
+  var open = b.getAttribute("aria-expanded") !== "true";
+  b.setAttribute("aria-expanded", open);
+  b.textContent = open ? "Hide abstract" : "Abstract";
+  b.closest(".paper").querySelector(".abstext").hidden = !open;
+});
+</script>
+
+<!-- Support for MathJax -->
+<script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script>
+
+<!-- end custom footer snippets -->

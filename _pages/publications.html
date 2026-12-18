@@ -1,0 +1,16 @@
+---
+layout: archive
+title: "Publications"
+permalink: /publications/
+author_profile: true
+---
+{% include base_path %}
+<p class="lead">Every paper in one list, grouped by status and newest first. To browse by topic, see <a href="{{ base_path }}/research/">Research</a>.</p>
+{% assign sorted = site.publications | sort: "date" | reverse %}
+{% for c in site.publication_category %}
+  {% assign list = sorted | where: "category", c[0] %}
+  {% if list.size > 0 %}
+    <h2 class="status-h" id="{{ c[0] }}">{{ c[1].title }} <small>{{ list.size }}</small></h2>
+    {% for p in list %}{% include paper.html paper=p %}{% endfor %}
+  {% endif %}
+{% endfor %}
