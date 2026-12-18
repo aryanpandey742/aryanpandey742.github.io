@@ -95,7 +95,17 @@ h1, h2, h3, .page__title, .archive__subtitle { font-family: var(--sb-serif); fon
 .rside a:hover { background: var(--sb-tint); color: var(--sb-accent); }
 .topic { scroll-margin-top: 90px; padding-bottom: 24px; }
 .topic h2 { font-size: 30px; border-bottom: 2px solid var(--global-text-color) !important; padding-bottom: 8px; margin-top: 1em; }
-h3.status { font-family: var(--sb-sans); font-size: 13px; font-weight: 600; color: var(--sb-accent); margin: 18px 0 0; }
+h3.status { display: flex; align-items: baseline; gap: 10px; font-family: var(--sb-serif); font-size: 24px; font-weight: 500; color: var(--sb-accent); background: var(--sb-tint); border-left: 4px solid var(--sb-accent); padding: 10px 16px; margin: 36px 0 8px; border-radius: 0 4px 4px 0; }
+h3.status:first-of-type { margin-top: 20px; }
+.status__n { font: 600 13px var(--sb-sans); color: var(--sb-muted); }
+.rview { scroll-margin-top: 90px; padding-bottom: 24px; }
+.rview__title { font-size: 36px; margin: 0 0 4px; border-bottom: 2px solid var(--global-text-color) !important; padding-bottom: 10px; }
+.rview__eyebrow { font: 600 12px var(--sb-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--sb-muted); margin: 0 0 6px; }
+.rside a.rside__all { display: flex; justify-content: space-between; align-items: center; font-family: var(--sb-serif); font-size: 20px; padding: 10px 12px; border: 1px solid var(--sb-accent); color: var(--sb-accent); border-radius: 6px; }
+.rside a.rside__all span { font: 600 12px var(--sb-sans); color: var(--sb-muted); }
+.rside__head { font-family: var(--sb-serif); font-size: 20px; color: var(--global-text-color); margin: 26px 0 4px; padding: 0 2px 6px; border-bottom: 1px solid var(--global-border-color); }
+.rside a.is-active { background: var(--sb-accent); color: #fff; }
+.rside a.rside__all.is-active span { color: rgba(255,255,255,.8); }
 .status-h { scroll-margin-top: 90px; border-bottom: 2px solid var(--global-text-color) !important; padding-bottom: 6px; }
 .status-h small { font: 14px var(--sb-sans); color: var(--sb-muted); }
 
@@ -126,3 +136,4 @@ h3.status { font-family: var(--sb-sans); font-size: 13px; font-weight: 600; colo
 .rsearch-wrap input[type="search"] { flex: 1; max-width: 420px; padding: 10px 14px; border: 1px solid var(--global-border-color); border-radius: 6px; font: 15px var(--sb-sans); }
 .rsearch-wrap input[type="search"]:focus { outline: 2px solid var(--sb-accent); outline-offset: 1px; }
 #rsearch-count { font: 13px var(--sb-sans); color: var(--sb-muted); white-space: nowrap; }
+.rview[hidden] { display: none !important; }

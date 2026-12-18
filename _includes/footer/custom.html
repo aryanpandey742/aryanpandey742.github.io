@@ -14,40 +14,52 @@ document.addEventListener("click", function (e) {
 <!-- Support for MathJax -->
 <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script>
 
-<!-- Research page: simple client-side filter over the already-rendered papers -->
+<!-- Research page: switch between "All papers" and one topic, and filter by search -->
 <script>
 (function () {
+  var views = document.querySelectorAll(".rview");
+  if (!views.length) return;
+  var links = document.querySelectorAll(".rside a[data-view]");
   var box = document.getElementById("rsearch");
-  if (!box) return;
   var countEl = document.getElementById("rsearch-count");
-  var topics = document.querySelectorAll("section.topic");
 
-  function run() {
-    var q = box.value.trim().toLowerCase();
-    var total = 0, shown = 0;
-    topics.forEach(function (topic) {
-      var anyInTopic = false;
-      var statusHeadings = topic.querySelectorAll("h3.status");
-      statusHeadings.forEach(function (h) { h.dataset.anyShown = "0"; });
-      topic.querySelectorAll(".paper").forEach(function (paper) {
-        total++;
-        var match = !q || paper.textContent.toLowerCase().indexOf(q) !== -1;
-        paper.style.display = match ? "" : "none";
-        if (match) {
-          shown++; anyInTopic = true;
-          var h = paper.previousElementSibling;
-          while (h && !h.classList.contains("status")) h = h.previousElementSibling;
-          if (h) h.dataset.anyShown = "1";
-        }
-      });
-      statusHeadings.forEach(function (h) { h.style.display = h.dataset.anyShown === "1" ? "" : "none"; });
-      topic.style.display = anyInTopic || !q ? "" : "none";
-      var h2 = topic.querySelector("h2");
-      if (h2) h2.style.display = anyInTopic || !q ? "" : "none";
-    });
-    countEl.textContent = q ? (shown + " of " + total + " papers") : "";
+  function show(id, scroll) {
+    var found = false;
+    views.forEach(function (v) { var on = v.id === "v-" + id; v.hidden = !on; if (on) found = true; });
+    if (!found) { id = "all"; views.forEach(function (v) { v.hidden = v.id !== "v-all"; }); }
+    links.forEach(function (a) { a.classList.toggle("is-active", a.dataset.view === id); });
+    if (scroll) { var r = document.querySelector(".rlay"); window.scrollTo({ top: r.getBoundingClientRect().top + window.scrollY - 90, behavior: "smooth" }); }
   }
-  box.addEventListener("input", run);
+
+  links.forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      e.preventDefault();
+      if (box && box.value) { box.value = ""; filter(); }
+      history.replaceState(null, "", "#" + a.dataset.view);
+      show(a.dataset.view, true);
+    });
+  });
+
+  function filter() {
+    var q = box.value.trim().toLowerCase();
+    if (q) show("all", false);
+    var all = document.getElementById("v-all"), shown = 0, total = 0;
+    all.querySelectorAll(".paper").forEach(function (p) {
+      total++;
+      var m = !q || p.textContent.toLowerCase().indexOf(q) !== -1;
+      p.style.display = m ? "" : "none";
+      if (m) shown++;
+    });
+    all.querySelectorAll("h3.status").forEach(function (h) {
+      var n = h.nextElementSibling, any = false;
+      while (n && !n.matches("h3.status")) { if (n.classList.contains("paper") && n.style.display !== "none") any = true; n = n.nextElementSibling; }
+      h.style.display = any ? "" : "none";
+    });
+    countEl.textContent = q ? shown + " of " + total + " papers" : "";
+  }
+  if (box) box.addEventListener("input", filter);
+
+  show((location.hash || "#all").slice(1), false);
 })();
 </script>
 

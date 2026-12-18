@@ -6,7 +6,8 @@ author_profile: false
 classes: wide
 ---
 {% include base_path %}
-<p class="lead">Papers by topic. Within each topic they are grouped into publications, working papers, work in progress and chapters, newest first. A paper can appear under more than one topic.</p>
+{% assign sorted = site.publications | sort: "date" | reverse %}
+<p class="lead">Every paper, newest first, grouped into publications, working papers, work in progress and chapters. Pick a topic on the left to see only the papers on that topic.</p>
 
 <div class="rsearch-wrap">
   <input type="search" id="rsearch" placeholder="Search papers, coauthors, journals…" aria-label="Search papers">
@@ -14,40 +15,38 @@ classes: wide
 </div>
 
 <div class="rlay">
-  <nav class="rside" aria-label="Topics">
-    <div class="rside__grp">Everything</div>
-    <a href="#all">All papers</a>
-    {% assign groups = site.data.topic_groups %}
-    {% for g in groups %}
+  <nav class="rside" aria-label="Research navigation">
+    <a href="#all" class="rside__all" data-view="all">All papers <span>{{ sorted | size }}</span></a>
+    <div class="rside__head">Topics</div>
+    {% for g in site.data.topic_groups %}
       <div class="rside__grp">{{ g }}</div>
-      {% for t in site.data.topics %}{% if t[1].group == g %}<a href="#{{ t[0] }}">{{ t[1].name }}</a>{% endif %}{% endfor %}
+      {% for t in site.data.topics %}{% if t[1].group == g %}<a href="#{{ t[0] }}" data-view="{{ t[0] }}">{{ t[1].name }}</a>{% endif %}{% endfor %}
     {% endfor %}
   </nav>
-  <div>
-    {% assign sorted = site.publications | sort: "date" | reverse %}
-    <section class="topic" id="all">
-      <h2>All papers</h2>
+
+  <div class="rmain">
+    <section class="rview" id="v-all">
+      <h2 class="rview__title">All papers</h2>
       {% for c in site.publication_category %}
-        {% assign shown = false %}
-        {% for p in sorted %}
-          {% if p.category == c[0] %}
-            {% unless shown %}<h3 class="status">{{ c[1].title }}</h3>{% assign shown = true %}{% endunless %}
-            {% include paper.html paper=p %}
-          {% endif %}
-        {% endfor %}
+        {% assign inc = sorted | where: "category", c[0] %}
+        {% if inc.size > 0 %}
+          <h3 class="status" id="all-{{ c[0] }}">{{ c[1].title }} <span class="status__n">{{ inc.size }}</span></h3>
+          {% for p in inc %}{% include paper.html paper=p %}{% endfor %}
+        {% endif %}
       {% endfor %}
     </section>
+
     {% for t in site.data.topics %}
-      <section class="topic" id="{{ t[0] }}">
-        <h2>{{ t[1].name }}</h2>
+      {% assign tp = sorted | where_exp: "p", "p.topics contains t[0]" %}
+      <section class="rview" id="v-{{ t[0] }}" hidden>
+        <p class="rview__eyebrow">Topic · {{ t[1].group }}</p>
+        <h2 class="rview__title">{{ t[1].name }}</h2>
         {% for c in site.publication_category %}
-          {% assign shown = false %}
-          {% for p in sorted %}
-            {% if p.category == c[0] and p.topics contains t[0] %}
-              {% unless shown %}<h3 class="status">{{ c[1].title }}</h3>{% assign shown = true %}{% endunless %}
-              {% include paper.html paper=p %}
-            {% endif %}
-          {% endfor %}
+          {% assign inc = tp | where: "category", c[0] %}
+          {% if inc.size > 0 %}
+            <h3 class="status">{{ c[1].title }} <span class="status__n">{{ inc.size }}</span></h3>
+            {% for p in inc %}{% include paper.html paper=p %}{% endfor %}
+          {% endif %}
         {% endfor %}
       </section>
     {% endfor %}
