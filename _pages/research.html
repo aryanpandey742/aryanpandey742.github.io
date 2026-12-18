@@ -15,8 +15,6 @@ classes: wide
       <div class="rside__grp">{{ g }}</div>
       {% for t in site.data.topics %}{% if t[1].group == g %}<a href="#{{ t[0] }}">{{ t[1].name }}</a>{% endif %}{% endfor %}
     {% endfor %}
-    <div class="rside__grp">Everything</div>
-    <a href="{{ base_path }}/publications/">Full list by status</a>
   </nav>
   <div>
     {% assign sorted = site.publications | sort: "date" | reverse %}

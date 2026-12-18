@@ -26,7 +26,7 @@ layout: default
   <div class="stats">
     {% for c in site.publication_category %}
       {% assign n = pubs | where: "category", c[0] | size %}
-      <a class="stat" href="{{ base_path }}/publications/#{{ c[0] }}"><b>{{ n }}</b><span>{{ c[1].title }}</span></a>
+      <a class="stat" href="{{ base_path }}/research/"><b>{{ n }}</b><span>{{ c[1].title }}</span></a>
     {% endfor %}
     <a class="stat" href="{{ base_path }}/research/"><b>{{ site.data.topics | size }}</b><span>Research topics</span></a>
   </div>

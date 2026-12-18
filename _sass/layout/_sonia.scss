@@ -40,7 +40,7 @@ h1, h2, h3, .page__title, .archive__subtitle { font-family: var(--sb-serif); fon
 .hero { background: #0b5d63; color: #fff; margin-top: 0; }
 .hero__in { max-width: 1180px; margin: auto; padding: 64px 20px; display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 48px; align-items: center; }
 .hero__name { font-family: var(--sb-display); font-weight: 500; font-size: clamp(44px, 6.5vw, 72px); line-height: 1; margin: 0 0 .15em; color: #fff; }
-.hero__role { font-family: var(--sb-display); font-style: italic; font-weight: 500; font-size: clamp(20px, 2.4vw, 25px); margin: 0 0 1.3em; }
+.hero__role { font-family: var(--sb-display); font-style: italic; font-weight: 500; font-size: clamp(24px, 2.8vw, 30px); margin: 0 0 1.3em; }
 .hero__role span { display: block; font: 15px var(--sb-sans); font-style: normal; opacity: .85; margin-top: 4px; }
 .hero p { max-width: 62ch; font-size: 17px; line-height: 1.6; }
 .hero a { color: #fff; }
@@ -112,4 +112,10 @@ h3.status { font-family: var(--sb-sans); font-size: 13px; font-weight: 600; colo
   .hero__photo { max-width: 180px; }
   .rlay { grid-template-columns: 1fr; }
   .rside { position: static; max-height: none; }
+}
+
+// The Research page has no author sidebar, so it shouldn't reserve the
+// sidebar's gutter on the right like other archive pages do; make it full width.
+@media screen and (min-width: 925px) {
+  .archive:has(.rlay) { width: 100% !important; margin-left: 0 !important; float: none !important; }
 }
