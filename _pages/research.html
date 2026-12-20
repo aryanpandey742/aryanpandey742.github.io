@@ -17,7 +17,7 @@ classes: wide
   <nav class="rside" aria-label="Research navigation">
     <a href="#all" class="rside__all" data-view="all">All Papers <span>{{ sorted | size }}</span></a>
     <div class="rside__sub">
-      {% for c in site.publication_category %}{% assign n = sorted | where: "category", c[0] | size %}<a href="#all-{{ c[0] }}" data-view="all" data-jump="all-{{ c[0] }}">{{ c[1].title }} <span>({{ n }})</span></a>{% endfor %}
+      {% for k in site.research_order %}{% assign n = sorted | where: "category", k | size %}<a href="#all-{{ k }}" data-view="all" data-jump="all-{{ k }}">{{ site.publication_category[k].title }} <span>({{ n }})</span></a>{% endfor %}
     </div>
     <div class="rside__head">Topics</div>
     {% for g in site.data.topic_groups %}
@@ -29,10 +29,10 @@ classes: wide
   <div class="rmain">
     <section class="rview" id="v-all">
       <h2 class="rview__title">All Papers</h2>
-      {% for c in site.publication_category %}
-        {% assign inc = sorted | where: "category", c[0] %}
+      {% for k in site.research_order %}
+        {% assign inc = sorted | where: "category", k %}
         {% if inc.size > 0 %}
-          <h3 class="status" id="all-{{ c[0] }}">{{ c[1].title }} <span class="status__n">{{ inc.size }}</span></h3>
+          <h3 class="status" id="all-{{ k }}">{{ site.publication_category[k].title }} <span class="status__n">{{ inc.size }}</span></h3>
           {% for p in inc %}{% include paper.html paper=p %}{% endfor %}
         {% endif %}
       {% endfor %}
@@ -43,10 +43,10 @@ classes: wide
       <section class="rview" id="v-{{ t[0] }}" hidden>
         <p class="rview__eyebrow">Topic · {{ t[1].group }}</p>
         <h2 class="rview__title">{{ t[1].name }}</h2>
-        {% for c in site.publication_category %}
-          {% assign inc = tp | where: "category", c[0] %}
+        {% for k in site.research_order %}
+          {% assign inc = tp | where: "category", k %}
           {% if inc.size > 0 %}
-            <h3 class="status">{{ c[1].title }} <span class="status__n">{{ inc.size }}</span></h3>
+            <h3 class="status">{{ site.publication_category[k].title }} <span class="status__n">{{ inc.size }}</span></h3>
             {% for p in inc %}{% include paper.html paper=p %}{% endfor %}
           {% endif %}
         {% endfor %}

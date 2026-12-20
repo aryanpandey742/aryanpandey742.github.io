@@ -171,3 +171,22 @@ h3.status:first-of-type { margin-top: 20px; }
 .ktable td.muted { font-size: 15px; }
 a.btn, a.btn:hover { text-decoration: none !important; }
 .pbtn--journal { font-weight: 600; border-width: 2px; }
+
+/* Top menu: name on the left, links on the right (wide screens only; phones keep the collapsing menu) */
+@media (min-width: 820px) {
+  .greedy-nav .visible-links { display: flex; align-items: center; }
+  .greedy-nav .visible-links li { display: block; }
+  .greedy-nav .visible-links li:nth-child(2) { margin-left: auto; }
+  .greedy-nav .visible-links li:nth-child(n+3) a, .greedy-nav .visible-links li:nth-child(2) a { margin: 0 .9rem; }
+  .greedy-nav .visible-links #theme-toggle > button { margin: 0 0 0 .9rem; }
+}
+
+/* The extra hamburger button sits on top of the light/dark button; links wrap instead */
+.greedy-nav > .greedy-nav__toggle { display: none !important; }
+@media (max-width: 819px) {
+  .greedy-nav .visible-links { display: flex; flex-wrap: wrap; align-items: center; }
+  .greedy-nav .visible-links li { display: block; }
+  .greedy-nav .visible-links li:first-child { flex-basis: 100%; }
+  .greedy-nav .visible-links li:nth-child(n+2) a { margin: 0 .8rem 0 0; }
+  .greedy-nav .visible-links #theme-toggle > button { margin: 0; }
+}

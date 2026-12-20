@@ -96,6 +96,13 @@ publication_category:
   chapters:
     title: 'Chapters & Reviews'
 
+# Order of sections on the Research page (Home keeps the order above)
+research_order:
+  - working
+  - published
+  - progress
+  - chapters
+
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
 breadcrumbs              : false # true, false (default)
