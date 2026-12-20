@@ -174,9 +174,12 @@ a.btn, a.btn:hover { text-decoration: none !important; }
 
 /* Top menu: name on the left, links on the right (wide screens only; phones keep the collapsing menu) */
 @media (min-width: 820px) {
-  .greedy-nav .visible-links { display: flex; align-items: center; }
+  /* Links sit in a box only as wide as they are, pushed right; the name is pinned left. */
+  /* This keeps the script from ever thinking the menu is too wide (it did in Safari). */
+  .greedy-nav { display: flex; justify-content: flex-end; min-height: 3.4rem; }
+  .greedy-nav .visible-links { display: flex; align-items: center; width: auto; }
   .greedy-nav .visible-links li { display: block; }
-  .greedy-nav .visible-links li:nth-child(2) { margin-left: auto; }
+  .greedy-nav .visible-links li:first-child { position: absolute; left: 0; top: 0; background: transparent; }
   .greedy-nav .visible-links li:nth-child(n+3) a, .greedy-nav .visible-links li:nth-child(2) a { margin: 0 .9rem; }
   .greedy-nav .visible-links #theme-toggle > button { margin: 0 0 0 .9rem; }
 }
