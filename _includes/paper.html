@@ -9,7 +9,7 @@
   <div class="paper__links">
     {% if p.abstract %}<button type="button" class="absbtn" aria-expanded="false">Abstract</button>{% endif %}
     {% for l in p.links %}<a class="pbtn" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
-    {% if p.category != "progress" %}<a class="pbtn pbtn--ghost" href="https://scholar.google.com/scholar?q=%22{{ p.title | url_encode }}%22+Bhalotra">Find paper</a>{% endif %}
+    {% if p.category != "progress" %}<a class="pbtn pbtn--ghost" href="https://scholar.google.com/scholar?q=%22{{ p.title | url_encode }}%22+Bhalotra">Find Paper</a>{% endif %}
   </div>
-  {% if p.abstract %}<p class="abstext" hidden>{{ p.abstract }}</p>{% endif %}
+  {% if p.abstract %}<div class="abstext" hidden>{{ p.abstract | markdownify }}</div>{% endif %}
 </div>

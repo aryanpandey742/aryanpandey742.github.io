@@ -28,18 +28,17 @@ layout: default
       {% assign n = pubs | where: "category", c[0] | size %}
       <a class="stat" href="{{ base_path }}/research/"><b>{{ n }}</b><span>{{ c[1].title }}</span></a>
     {% endfor %}
-    <a class="stat" href="{{ base_path }}/research/"><b>{{ site.data.topics | size }}</b><span>Research topics</span></a>
+    <a class="stat" href="{{ base_path }}/research/"><b>{{ site.data.topics | size }}</b><span>Research Topics</span></a>
   </div>
 
   <section>
-    <h2>Recent highlights</h2>
-    <p class="lead">New and recently published work. The full list, by topic and status, is on the <a href="{{ base_path }}/research/">Research</a> page.</p>
+    <div class="sechead"><h2>Recent Highlights</h2><a class="sechead__more" href="{{ base_path }}/research/">All research &rarr;</a></div>
     {% assign hl = pubs | where: "highlight", true | sort: "date" | reverse %}
     {% for p in hl %}{% include paper.html paper=p %}{% endfor %}
   </section>
 
   <section>
-    <h2>Research areas</h2>
+    <h2>Research Areas</h2>
     <div class="grid2">
       {% assign groups = site.data.topic_groups %}
       {% for g in groups %}
@@ -55,7 +54,7 @@ layout: default
 
   <section class="grid2">
     <div>
-      <h2>News &amp; honours</h2>
+      <h2>News &amp; Honours</h2>
       <ul class="news">
         {% for n in site.data.news %}<li><b>{{ n.date }}</b> · {{ n.text }}</li>{% endfor %}
       </ul>

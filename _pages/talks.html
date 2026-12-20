@@ -1,11 +1,11 @@
 ---
 layout: archive
-title: "Talks & media"
+title: "Talks & Media"
 permalink: /talks/
 author_profile: true
 ---
 {% include base_path %}
-<h2>Blogs, briefs and videos</h2>
+<h2>Blogs, Briefs and Videos</h2>
 <table class="dtable">
   <thead><tr><th>Date</th><th>Piece</th><th>Outlet</th></tr></thead>
   <tbody>
@@ -13,13 +13,13 @@ author_profile: true
   </tbody>
 </table>
 
-<h2>Invited keynotes</h2>
+<h2>Invited Keynotes</h2>
 {% assign talks = site.talks | sort: "date" | reverse %}
 {% assign years = talks | map: "date" | map: "year" %}
 {% assign prev = "" %}
 {% for t in talks %}
   {% assign y = t.date | date: "%Y" %}
-  {% if y != prev %}{% unless prev == "" %}</tbody></table>{% endunless %}<div class="year">{{ y }}</div><table class="dtable"><tbody>{% assign prev = y %}{% endif %}
-  <tr><td class="num" style="width:70px">{{ t.date | date: "%b" }}</td><td>{{ t.title }}</td><td class="muted">{{ t.location }}</td></tr>
+  {% if y != prev %}{% unless prev == "" %}</tbody></table>{% endunless %}<div class="year">{{ y }}</div><table class="dtable ktable"><colgroup><col class="k1"><col><col class="k3"></colgroup><tbody>{% assign prev = y %}{% endif %}
+  <tr><td class="num">{{ t.date | date: "%b" }}</td><td>{{ t.title }}</td><td class="muted">{{ t.location }}</td></tr>
 {% endfor %}
 </tbody></table>

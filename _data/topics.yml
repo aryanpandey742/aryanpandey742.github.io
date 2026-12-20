@@ -1,34 +1,34 @@
 # Research topics. 'group' sets the heading they sit under on the Research page.
 mh:
-  name: 'Mental health'
+  name: 'Mental Health'
   group: 'Health'
 rh:
-  name: 'Reproductive health & fertility'
+  name: 'Reproductive Health & Fertility'
   group: 'Health'
 ch:
-  name: 'Child health & human capital'
+  name: 'Child Health & Human Capital'
   group: 'Health'
 hp:
-  name: 'Health policy & chronic disease'
+  name: 'Health Policy & Chronic Disease'
   group: 'Health'
 vaw:
-  name: 'Crime & violence against women'
+  name: 'Crime & Violence Against Women'
   group: 'Gender'
 lab:
-  name: 'Women in the labour market'
+  name: 'Women in the Labour Market'
   group: 'Gender'
 law:
-  name: 'Law, legal change & property rights'
+  name: 'Law, Legal Change & Property Rights'
   group: 'Gender'
 pol:
-  name: 'Women in politics'
-  group: 'Political economy'
+  name: 'Women in Politics'
+  group: 'Political Economy'
 rel:
-  name: 'Religious identity'
-  group: 'Political economy'
+  name: 'Religious Identity'
+  group: 'Political Economy'
 mgt:
-  name: 'Management & leadership'
+  name: 'Management & Leadership'
   group: 'Management'
 oth:
-  name: 'Other: development & labour'
+  name: 'Other: Development & Labour'
   group: 'Other'

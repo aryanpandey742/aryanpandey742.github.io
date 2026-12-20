@@ -38,7 +38,7 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?view_op=search_authors&mauthors=Sonia+Bhalotra"
+  googlescholar    : "https://scholar.google.com/citations?user=8cVWBQYAAAAJ&hl=en"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : # URL
@@ -90,11 +90,11 @@ publication_category:
   published:
     title: 'Publications'
   working:
-    title: 'Working papers'
+    title: 'Working Papers'
   progress:
-    title: 'Work in progress'
+    title: 'Work in Progress'
   chapters:
-    title: 'Chapters & reviews'
+    title: 'Chapters & Reviews'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews

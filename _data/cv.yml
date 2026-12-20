@@ -1,0 +1,79 @@
+# CV page sections, taken from Sonia's CV (December 2026).
+# Each item: y = years, t = text. Edit here; the CV page updates itself.
+- title: "Employment"
+  items:
+    - {y: "2021–", t: "Professor of Economics, University of Warwick"}
+    - {y: "2013–2021", t: "Professor of Economics, University of Essex"}
+    - {y: "2010–2013", t: "Professor of Economics, University of Bristol"}
+    - {y: "2003–2010", t: "Associate Professor, University of Bristol"}
+    - {y: "1995–2003", t: "Assistant Professor, University of Bristol"}
+    - {y: "1998–2000", t: "Senior Research Fellow, Department of Applied Economics, Cambridge, and Fellow at Newnham and Wolfson College (on leave from Bristol)"}
+
+- title: "Education"
+  items:
+    - {y: "1995", t: "DPhil Economics, University of Oxford (thesis on labour markets, supervised by Professor Steve Nickell)"}
+    - {y: "1989", t: "MPhil Economics, University of Oxford"}
+    - {y: "1987", t: "BSc (Hons) Economics, University of Delhi, First Class"}
+
+- title: "Fellowships & Honours"
+  items:
+    - {y: "2026–", t: "Fellow of the British Academy"}
+    - {y: "2025–", t: "Fellow, Royal Economic Society"}
+    - {y: "2025–", t: "Research Fellow, Rockwool Foundation Berlin"}
+    - {y: "2024–", t: "Research Fellow, CESifo Munich"}
+    - {y: "2022–", t: "Research Fellow, Institute for Fiscal Studies (IFS), London"}
+    - {y: "2021–", t: "Fellow, International Economic Association"}
+    - {y: "2021–", t: "Fellow, Institute for Social and Economic Research, University of Essex"}
+    - {y: "2021–2027", t: "European Research Council Advanced Grant, Principal Investigator (the only woman among 8 awards on the Economics and Business panel)"}
+    - {y: "2019–", t: "Fellow, UK Academy of Social Sciences"}
+    - {y: "2019–", t: "Research Fellow, Centre for Economic Policy Research (CEPR), London"}
+    - {y: "2019–", t: "Associate Fellow, Instituto de Estudos para Políticas de Saúde (IEPS), Brazil"}
+    - {y: "2015–2018", t: "Elected CROP Fellow, Bergen"}
+    - {y: "2012–", t: "Research Fellow, IZA"}
+    - {y: "2012–2020", t: "Research Fellow, Danish SFI (now VIVE), Copenhagen"}
+
+- title: "Research Rankings"
+  items:
+    - {y: "RePEc", t: "Top 1% of female economists worldwide"}
+    - {y: "RePEc", t: "Top 2% of all economists in Europe, including the UK"}
+    - {y: "RePEc", t: "Top 3.5% of all economists worldwide"}
+    - {y: "IZA", t: "Top 1% of authors by downloads (rank 36 of 12,927 IZA DP authors)"}
+
+- title: "Leadership & Visiting Positions"
+  items:
+    - {y: "2027–", t: "Research Leader, Gender in the Economy initiative, CEPR London"}
+    - {y: "2026", t: "Visiting Professor, Centre for Health and Wellbeing, Princeton"}
+    - {y: "2026", t: "East Coast lecture tour: UPenn, World Bank Research Department, Princeton, Yale, Columbia, NYU"}
+    - {y: "2025", t: "Visiting Professor, Department of Economics, University of California, Berkeley"}
+    - {y: "2025", t: "Lecture tour in Australia: UTS, UNSW, Monash, Melbourne, ANU"}
+    - {y: "2024–2027", t: "Professor (10%), Erasmus University Rotterdam"}
+    - {y: "2024", t: "Invited Visitor, Becker Friedman Institute, University of Chicago"}
+    - {y: "2024", t: "Visiting Professor, CES Munich"}
+    - {y: "2024–", t: "Invited Researcher, J-PAL"}
+    - {y: "2018–2019", t: "Malmsten Visiting Professor, University of Gothenburg"}
+    - {y: "2011–2012", t: "Visiting Professor, University of Oxford"}
+
+- title: "Editorial Roles"
+  items:
+    - {y: "2021–", t: "Associate Editor, The Economic Journal (second term)"}
+    - {y: "2021–", t: "Editorial Board, World Bank Research Observer"}
+    - {y: "2025–", t: "Advisory Board, Oxford Research Encyclopaedia of Economics and Finance"}
+    - {y: "2020–2025", t: "Senior Editor, Oxford Research Encyclopaedia of Economics and Finance"}
+    - {y: "2020–2024", t: "Editorial Board, Review of Income and Wealth"}
+
+- title: "Committees & Advisory Boards"
+  note: "Selected current roles. The full list is in the CV (PDF)."
+  items:
+    - {y: "2026–2028", t: "Steering Board, POSIE project on postpartum depression, Oxford Health Biomedical Research Centre"}
+    - {y: "2025–", t: "Standards of Conduct Committee, Royal Economic Society"}
+    - {y: "2025–", t: "International Advisory Board, EqualNovaEra, Nova School of Business and Economics, Lisbon"}
+    - {y: "2024–", t: "Council of the Royal Economic Society, elected member"}
+    - {y: "2024–2029", t: "Advisory Board, FaMiGrowth, French National Research Agency"}
+    - {y: "2023–2025", t: "Technical Advisory Group, Family Planning Impact Consortium, Guttmacher"}
+    - {y: "2023–", t: "Committee, CEPR WeAre seminar series by women for women"}
+    - {y: "2023–", t: "Scientific Committee, Ridge Forum–WELAC Workshop on Gender Economics"}
+    - {y: "2022–", t: "Committee on Women in Economics, European Economic Association"}
+    - {y: "2022–", t: "Lancet Citizens Survey: Reimagining India's Health System, Lancet Commission"}
+    - {y: "2022–", t: "International Advisory Board, NIHR global health research group GEMMS"}
+    - {y: "2018–", t: "International Advisory Board, Lancet Commission for Women in Science, Medicine and Global Health"}
+    - {y: "2018–", t: "UKRI Future Leaders Fellowships Peer Review College"}

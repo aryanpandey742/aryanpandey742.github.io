@@ -1,20 +1,21 @@
 ---
-title: 'Antidepressant use among children: Evidence from Danish registers'
+title: Antidepressant treatment in childhood
 collection: publications
 category: working
 permalink: /publication/antidepressant-use-among-children-evidence-from-danish-regis
 date: 2026-06-01 23:06:00
-venue: 'CAGE WP 765, revised December 2026'
-coauthors: 'M Daysal, M Trandafir'
+venue: CAGE WP 765, revised December 2026
+coauthors: M Daysal, M Trandafir
 year: 2026
-status_note: 'NEW'
-topics: [mh]
+status_note: NEW
+topics:
+- mh
 highlight: true
 links:
-  - label: 'IFS summary'
-    url: 'https://ifs.org.uk/publications/antidepressant-treatment-childhood'
-abstract: 'Half of mental health disorders begin by age 14. Linking Danish administrative registers, we provide some of the first evidence on the effects of treating children with antidepressants, using the quasi-random assignment of patients to psychiatrists with different prescribing tendencies. Treatment at ages 8 to 15 raises test scores at 16, especially in maths, and enrolment in further education at 18. By ages 25 to 30, treated children have higher employment and earnings and less welfare dependence, with fewer suicide attempts, self-harm incidents and hospital visits. Gains are largest for low-income children, who are least likely to be treated.'
-citation: 'S Bhalotra, M Daysal, M Trandafir (2026). "Antidepressant use among children: Evidence from Danish registers." <i>CAGE WP 765, revised December 2026</i>.'
+- label: IFS summary
+  url: https://ifs.org.uk/publications/antidepressant-treatment-childhood
+abstract: Lifetime mental health disorders often emerge in childhood, but treatment rates are low and antidepressant treatment for children is controversial. Using Danish registers and leveraging conditional random assignment of children to psychiatrists with different prescribing tendencies, we find that antidepressant treatment leads to higher test scores, post-compulsory education and employment, earnings and welfare dependence in adulthood. Suicide attempts and self-harm decline. Gains are larger for low-SES children. Using the marginal treatment effects framework, we find evidence consistent with under-treatment among low SES children (and boys). The evidence suggest early intervention on mental health can improve future economic outcomes and inequality.
+citation: S Bhalotra, M Daysal, M Trandafir (2026). "Antidepressant treatment in childhood." <i>CAGE WP 765, revised December 2026</i>.
 ---
 
-Half of mental health disorders begin by age 14. Linking Danish administrative registers, we provide some of the first evidence on the effects of treating children with antidepressants, using the quasi-random assignment of patients to psychiatrists with different prescribing tendencies. Treatment at ages 8 to 15 raises test scores at 16, especially in maths, and enrolment in further education at 18. By ages 25 to 30, treated children have higher employment and earnings and less welfare dependence, with fewer suicide attempts, self-harm incidents and hospital visits. Gains are largest for low-income children, who are least likely to be treated.
+Lifetime mental health disorders often emerge in childhood, but treatment rates are low and antidepressant treatment for children is controversial. Using Danish registers and leveraging conditional random assignment of children to psychiatrists with different prescribing tendencies, we find that antidepressant treatment leads to higher test scores, post-compulsory education and employment, earnings and welfare dependence in adulthood. Suicide attempts and self-harm decline. Gains are larger for low-SES children. Using the marginal treatment effects framework, we find evidence consistent with under-treatment among low SES children (and boys). The evidence suggest early intervention on mental health can improve future economic outcomes and inequality.

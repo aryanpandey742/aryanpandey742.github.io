@@ -6,7 +6,7 @@ document.addEventListener("click", function (e) {
   var b = e.target.closest(".absbtn"); if (!b) return;
   var open = b.getAttribute("aria-expanded") !== "true";
   b.setAttribute("aria-expanded", open);
-  b.textContent = open ? "Hide abstract" : "Abstract";
+  b.textContent = open ? "Hide Abstract" : "Abstract";
   b.closest(".paper").querySelector(".abstext").hidden = !open;
 });
 </script>

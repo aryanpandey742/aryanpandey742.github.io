@@ -7,7 +7,6 @@ classes: wide
 ---
 {% include base_path %}
 {% assign sorted = site.publications | sort: "date" | reverse %}
-<p class="lead">Every paper, newest first, grouped into publications, working papers, work in progress and chapters. Pick a topic on the left to see only the papers on that topic.</p>
 
 <div class="rsearch-wrap">
   <input type="search" id="rsearch" placeholder="Search papers, coauthors, journals…" aria-label="Search papers">
@@ -16,7 +15,7 @@ classes: wide
 
 <div class="rlay">
   <nav class="rside" aria-label="Research navigation">
-    <a href="#all" class="rside__all" data-view="all">All papers <span>{{ sorted | size }}</span></a>
+    <a href="#all" class="rside__all" data-view="all">All Papers <span>{{ sorted | size }}</span></a>
     <div class="rside__sub">
       {% for c in site.publication_category %}{% assign n = sorted | where: "category", c[0] | size %}<a href="#all-{{ c[0] }}" data-view="all" data-jump="all-{{ c[0] }}">{{ c[1].title }} <span>({{ n }})</span></a>{% endfor %}
     </div>
@@ -29,7 +28,7 @@ classes: wide
 
   <div class="rmain">
     <section class="rview" id="v-all">
-      <h2 class="rview__title">All papers</h2>
+      <h2 class="rview__title">All Papers</h2>
       {% for c in site.publication_category %}
         {% assign inc = sorted | where: "category", c[0] %}
         {% if inc.size > 0 %}

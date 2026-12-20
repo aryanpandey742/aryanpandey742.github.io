@@ -2,9 +2,9 @@
 main:
   - title: "Research"
     url: /research/
-  - title: "Projects & grants"
+  - title: "Projects & Grants"
     url: /projects/
-  - title: "Talks & media"
+  - title: "Talks & Media"
     url: /talks/
   - title: "CV"
     url: /cv/
