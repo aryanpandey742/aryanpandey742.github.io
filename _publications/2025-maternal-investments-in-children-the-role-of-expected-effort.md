@@ -16,9 +16,9 @@ links:
 citation: 'S Bhalotra, A Delavande, P Font, J Maselko (2025). "Maternal investments in children: The role of expected effort and returns." <i>The Economic Journal</i>.'
 abstract: 'We investigate the importance of subjective expectations of returns to and effort costs of the two principal investments that mothers make in newborns: breastfeeding and stimulation. We find heterogeneity across mothers in rural Pakistan in expected effort costs and expected returns for outcomes in the cognitive, socio-emotional and health domains, and that this contributes to explaining heterogeneity in investments. We find no significant differences across women in preferences for child developmental outcomes. We simulate the impact of alternative policies on investments. Our findings highlight the relevance of interventions designed to address maternal depression and reduce perinatal fatigue alongside interventions that increase perceived returns to investments.'
 journal_url: https://doi.org/10.1093/ej/ueae059
-journal_label: EJ
+journal_label: Paper
 wp_url: https://ideas.repec.org/p/cge/wacage/637.html
-wp_label: CAGE WP
+wp_label: Working Paper
 ---
 
 We investigate the importance of subjective expectations of returns to and effort costs of the two principal investments that mothers make in newborns: breastfeeding and stimulation. We find heterogeneity across mothers in rural Pakistan in expected effort costs and expected returns for outcomes in the cognitive, socio-emotional and health domains, and that this contributes to explaining heterogeneity in investments. We find no significant differences across women in preferences for child developmental outcomes. We simulate the impact of alternative policies on investments. Our findings highlight the relevance of interventions designed to address maternal depression and reduce perinatal fatigue alongside interventions that increase perceived returns to investments.
