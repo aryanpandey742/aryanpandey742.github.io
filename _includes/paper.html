@@ -8,8 +8,10 @@
   <div class="paper__chips">{% for k in p.topics %}<a class="chip" href="{{ base_path }}/research/#{{ k }}">{{ site.data.topics[k].name }}</a>{% endfor %}</div>
   <div class="paper__links">
     {% if p.abstract %}<button type="button" class="absbtn" aria-expanded="false">Abstract</button>{% endif %}
+    {% if p.journal_url %}<a class="pbtn pbtn--journal" href="{{ p.journal_url }}">{{ p.journal_label }}</a>{% endif %}
+    {% if p.wp_url %}<a class="pbtn" href="{{ p.wp_url }}">{{ p.wp_label }}</a>{% endif %}
     {% for l in p.links %}<a class="pbtn" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
-    {% if p.category != "progress" %}<a class="pbtn pbtn--ghost" href="https://scholar.google.com/scholar?q=%22{{ p.title | url_encode }}%22+Bhalotra">Find Paper</a>{% endif %}
+    {% unless p.journal_url or p.wp_url or p.category == "progress" %}<a class="pbtn pbtn--ghost" href="https://scholar.google.com/scholar?q=%22{{ p.title | url_encode }}%22+Bhalotra">Find Paper</a>{% endunless %}
   </div>
   {% if p.abstract %}<div class="abstext" hidden>{{ p.abstract | markdownify }}</div>{% endif %}
 </div>

@@ -5,9 +5,10 @@ category: progress
 permalink: /publication/misogyny-and-sexual-harassment-experimental-evidence-from-so
 date: 2026-06-01 22:41:00
 venue: ''
-coauthors: 'M Stalinski'
+coauthors: M Stalinski
 year: 2026
-topics: [vaw]
+topics:
+- vaw
 ---
 
 
