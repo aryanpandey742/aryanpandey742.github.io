@@ -21,6 +21,7 @@
     - {y: "2025–", t: "Fellow, Royal Economic Society"}
     - {y: "2025–", t: "Research Fellow, Rockwool Foundation Berlin"}
     - {y: "2024–", t: "Research Fellow, CESifo Munich"}
+    - {y: "2024–", t: "Invited Researcher, J-PAL"}
     - {y: "2022–", t: "Research Fellow, Institute for Fiscal Studies (IFS), London"}
     - {y: "2021–", t: "Fellow, International Economic Association"}
     - {y: "2021–", t: "Fellow, Institute for Social and Economic Research, University of Essex"}
@@ -39,41 +40,80 @@
     - {y: "RePEc", t: "Top 3.5% of all economists worldwide"}
     - {y: "IZA", t: "Top 1% of authors by downloads (rank 36 of 12,927 IZA DP authors)"}
 
-- title: "Leadership & Visiting Positions"
+- title: "Visiting Positions"
   items:
     - {y: "2027–", t: "Research Leader, Gender in the Economy initiative, CEPR London"}
-    - {y: "2026", t: "Visiting Professor, Centre for Health and Wellbeing, Princeton"}
-    - {y: "2026", t: "East Coast lecture tour: UPenn, World Bank Research Department, Princeton, Yale, Columbia, NYU"}
-    - {y: "2025", t: "Visiting Professor, Department of Economics, University of California, Berkeley"}
-    - {y: "2025", t: "Lecture tour in Australia: UTS, UNSW, Monash, Melbourne, ANU"}
+    - {y: "2026", t: "Visiting Professor, Centre for Health and Wellbeing, Princeton (Sep–Oct)"}
+    - {y: "2026", t: "East Coast lecture tour: UPenn, World Bank Research Department, Princeton, Yale, Columbia, NYU (Sep–Oct)"}
+    - {y: "2025", t: "Visiting Professor, Department of Economics, University of California, Berkeley (Nov)"}
+    - {y: "2025", t: "Lecture tour in Australia: UTS, UNSW, Monash, Melbourne, ANU (Apr)"}
     - {y: "2024–2027", t: "Professor (10%), Erasmus University Rotterdam"}
-    - {y: "2024", t: "Invited Visitor, Becker Friedman Institute, University of Chicago"}
-    - {y: "2024", t: "Visiting Professor, CES Munich"}
-    - {y: "2024–", t: "Invited Researcher, J-PAL"}
+    - {y: "2024", t: "Visiting Professor, Faculty of Economics, University of Cambridge (Oct–Nov)"}
+    - {y: "2024", t: "Invited Visitor, Becker Friedman Institute, University of Chicago (24 Sep–4 Oct)"}
+    - {y: "2024", t: "Visitor, Chicago Fed (Sep)"}
+    - {y: "2024", t: "Visiting Professor, CES Munich (May)"}
+    - {y: "2023", t: "Invited Visitor, University of Notre Dame, New Frontiers Lecture Series (Apr)"}
+    - {y: "2023", t: "Visitor, Economics Research Department, Federal Reserve Bank of Chicago (Apr)"}
     - {y: "2018–2019", t: "Malmsten Visiting Professor, University of Gothenburg"}
+    - {y: "2014–2017", t: "Visiting Professor, University of Duisburg-Essen"}
+    - {y: "2014", t: "Visitor, Research Department, Federal Reserve Bank of Chicago (Apr)"}
+    - {y: "2014", t: "Visitor, Population Studies Center, University of Pennsylvania (Apr)"}
     - {y: "2011–2012", t: "Visiting Professor, University of Oxford"}
 
-- title: "Editorial Roles"
-  items:
-    - {y: "2021–", t: "Associate Editor, The Economic Journal (second term)"}
-    - {y: "2021–", t: "Editorial Board, World Bank Research Observer"}
-    - {y: "2025–", t: "Advisory Board, Oxford Research Encyclopaedia of Economics and Finance"}
-    - {y: "2020–2025", t: "Senior Editor, Oxford Research Encyclopaedia of Economics and Finance"}
-    - {y: "2020–2024", t: "Editorial Board, Review of Income and Wealth"}
-
-- title: "Committees & Advisory Boards"
-  note: "Selected current roles. The full list is in the CV (PDF)."
+- title: "Scientific Committees & Service"
   items:
     - {y: "2026–2028", t: "Steering Board, POSIE project on postpartum depression, Oxford Health Biomedical Research Centre"}
     - {y: "2025–", t: "Standards of Conduct Committee, Royal Economic Society"}
     - {y: "2025–", t: "International Advisory Board, EqualNovaEra, Nova School of Business and Economics, Lisbon"}
     - {y: "2024–", t: "Council of the Royal Economic Society, elected member"}
     - {y: "2024–2029", t: "Advisory Board, FaMiGrowth, French National Research Agency"}
-    - {y: "2023–2025", t: "Technical Advisory Group, Family Planning Impact Consortium, Guttmacher"}
+    - {y: "2023–2025", t: "Technical Advisory Group, Family Planning Impact Consortium, Guttmacher Institute"}
+    - {y: "2023–", t: "Interdisciplinary co-lead, Health Spotlight, University of Warwick"}
     - {y: "2023–", t: "Committee, CEPR WeAre seminar series by women for women"}
     - {y: "2023–", t: "Scientific Committee, Ridge Forum–WELAC Workshop on Gender Economics"}
     - {y: "2022–", t: "Committee on Women in Economics, European Economic Association"}
     - {y: "2022–", t: "Lancet Citizens Survey: Reimagining India's Health System, Lancet Commission"}
     - {y: "2022–", t: "International Advisory Board, NIHR global health research group GEMMS"}
+    - {y: "2022–", t: "Senior Management Team, Department of Economics, Warwick"}
+    - {y: "2022–", t: "Senior Hiring Committee, Department of Economics, Warwick"}
+    - {y: "2021–2023", t: "Evidence Panel, Early Intervention Foundation, London"}
+    - {y: "2021–", t: "Associate Editor, The Economic Journal (second term)"}
+    - {y: "2021–", t: "Editorial Board, World Bank Research Observer"}
+    - {y: "2021–2023", t: "Wellbeing, Equality, Diversity and Gender Group, Department of Economics, Warwick"}
+    - {y: "2020–", t: "UKRI Future Leaders Fellowship Scheme Peer Review College"}
+    - {y: "2020–2025", t: "Senior Editor, Oxford Research Encyclopaedia of Economics and Finance"}
+    - {y: "2025–", t: "Advisory Board, Oxford Research Encyclopaedia of Economics and Finance"}
+    - {y: "2020", t: "Advisory consultant, World Health Organization Behavioural Insights Team (with Busara Centre and CERP)"}
+    - {y: "2020–", t: "Invited member, Corona Economic Research Network, Stockholm School of Economics"}
+    - {y: "2020–", t: "Advisory Committee, Research Centre on Development Economics, University of Kent"}
     - {y: "2018–", t: "International Advisory Board, Lancet Commission for Women in Science, Medicine and Global Health"}
+    - {y: "2018–", t: "International Advisory Board, Millennium Nucleus for the Study of the Life Course and Vulnerability, Santiago"}
+    - {y: "2014–", t: "International Advisory Board, Academics Stand Against Poverty, Yale"}
+    - {y: "2010–2016", t: "Council, European Society of Population Economics"}
+    - {y: "2017–", t: "Steering Group, UNICEF Humanitarian Crises and Adolescents Network"}
+    - {y: "2011–", t: "International Advisory Board, CEMIS, University of Göttingen"}
+    - {y: "2014–2018", t: "Advisory Board, Development Economics Centre, University of East Anglia"}
+    - {y: "2014", t: "Consultant to Action Aid on Violence Against Women"}
+    - {y: "2013–", t: "Elected member, European Development Research Network"}
+    - {y: "2009–2011", t: "WHO Scientific Resource Group on Health Equity Analysis and Research, research sub-group"}
+    - {y: "2012–", t: "Planning Committee, Households in Conflict Network"}
+    - {y: "2012–", t: "International Scientific Advisory Board, Centre for Modern Indian Studies, University of Göttingen"}
+
+- title: "Editorial & Scientific Review"
+  items:
+    - {y: "2021–", t: "Associate Editor, The Economic Journal (second term)"}
+    - {y: "2021–", t: "Editorial Board, World Bank Research Observer"}
+    - {y: "2020–2025", t: "Senior Editor, Oxford Research Encyclopaedia of Economics and Finance"}
+    - {y: "2020–2024", t: "Editorial Board, Review of Income and Wealth"}
+    - {y: "2020–", t: "British Academy Knowledge Frontiers Peer Review"}
+    - {y: "2020–2021", t: "Scientific Programme Committee, European Society of Population Economics"}
     - {y: "2018–", t: "UKRI Future Leaders Fellowships Peer Review College"}
+    - {y: "2016–2020", t: "Global Challenges Research Fund Peer Review Group"}
+    - {y: "2014", t: "International Assessor, Nordforsk Health & Welfare Grants"}
+    - {y: "2012", t: "International Review Panel, Danish Council for Independent Research"}
+    - {y: "2011–2018", t: "British Academy Area Panel for South Asia"}
+    - {y: "2011", t: "Assessment Panel, ESRC Future Research Leaders Scheme"}
+    - {y: "2010–2012", t: "ESRC Peer Review College"}
+    - {y: "2005", t: "Panel Member, ESRC Seminars Competition"}
+    - {y: "2005", t: "Panel Member, ESRC First Grants Scheme Commissioning Panel"}
+    - {y: "2002–2008", t: "ESRC Virtual Research College"}
