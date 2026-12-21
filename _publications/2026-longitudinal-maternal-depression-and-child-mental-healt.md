@@ -1,5 +1,5 @@
 ---
-title: 'Longitudinal maternal depression and child mental health from pregnancy to child age 7: A study of three life course frameworks'
+title: 'Longitudinal maternal depression and child mental health from pregnancy to child age 7: a study of three life course frameworks'
 collection: publications
 category: published
 permalink: /publication/longitudinal-maternal-depression-and-child-mental-healt
@@ -10,7 +10,7 @@ year: 2026
 topics:
 - mh
 - ch
-citation: 'Frost A, Shartle K, Escobar Carias M et al. (2026). "Longitudinal maternal depression and child mental health from pregnancy to child age 7: A study of three life course frameworks." <i>Social Psychiatry and Psychiatric Epidemiology</i>.'
+citation: 'Frost A, Shartle K, Escobar Carias M et al. (2026). "Longitudinal maternal depression and child mental health from pregnancy to child age 7: a study of three life course frameworks." <i>Social Psychiatry and Psychiatric Epidemiology</i>.'
 abstract: 'Purpose: Maternal depression is associated with mental health difficulties in children, but it is unclear how the timing or duration of depressive symptoms impact child outcomes. This study tested three life course frameworks in the longitudinal association between maternal depression and child mental health: sensitive periods, accumulation, and chain of risk.
 
 

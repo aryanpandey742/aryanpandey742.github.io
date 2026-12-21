@@ -1,5 +1,5 @@
 ---
-title: 'Disability severity and risk of new or recurrent intimate partner violence: Evidence from a cohort study in rural Pakistan'
+title: Disability severity and risk of new or recurrent intimate partner violence – evidence from a cohort study in rural Pakistan
 collection: publications
 category: published
 permalink: /publication/disability-severity-and-risk-of-new-or-recurrent-intima
@@ -10,7 +10,7 @@ year: 2025
 topics:
 - vaw
 - hp
-citation: 'Collins A, Maselko J, Hagaman A et al. (2025). "Disability severity and risk of new or recurrent intimate partner violence: Evidence from a cohort study in rural Pakistan." <i>Disability and Health Journal 18(1)</i>.'
+citation: Collins A, Maselko J, Hagaman A et al. (2025). "Disability severity and risk of new or recurrent intimate partner violence – evidence from a cohort study in rural Pakistan." <i>Disability and Health Journal 18(1)</i>.
 abstract: 'Background: People with disabilities are more likely to experience intimate partner violence (IPV) than those without. Most research examining the relationship between disability and IPV, however, is cross-sectional and approaches disability as a binary variable. This relationship is also important to consider in a South Asian context, where it may be affected by cultural norms surrounding IPV, and resources for people with disabilities.
 
 

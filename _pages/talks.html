@@ -10,11 +10,30 @@ classes: wide
   <p>I have given keynotes or served as a panellist at about 40 academic and policy conferences in the last five years.</p>
 </div>
 
+<h2>Invited Keynotes</h2>
+{% assign talks = site.talks | sort: "date" | reverse %}
+{% assign years = talks | map: "date" | map: "year" %}
+{% assign prev = "" %}
+{% for t in talks %}
+  {% assign y = t.date | date: "%Y" %}
+  {% if y != prev %}{% unless prev == "" %}</tbody></table>{% endunless %}<div class="year">{{ y }}</div><table class="dtable ktable"><colgroup><col class="k1"><col><col class="k3"></colgroup><tbody>{% assign prev = y %}{% endif %}
+  <tr><td class="num">{{ t.date | date: "%b" }}</td><td>{{ t.title }}</td><td class="muted">{{ t.location }}</td></tr>
+{% endfor %}
+</tbody></table>
+
 <h2>Policy Engagement</h2>
 <ul class="news">
   <li>Commentary and evidence to the UK House of Commons Library and the Public Accounts Committee on the government’s strategy for addressing violence against women</li>
   <li>Evidence to the Parliamentary Office of Science and Technology on postpartum depression and its persistent impacts on employment and parenting</li>
 </ul>
+
+<h2>Blogs, Briefs and Videos</h2>
+<table class="dtable">
+  <thead><tr><th>Date</th><th>Piece</th><th>Outlet</th></tr></thead>
+  <tbody>
+  {% for b in site.data.media %}<tr><td class="num">{{ b.date }}</td><td><a href="{{ b.url }}">{{ b.title }}</a></td><td>{{ b.outlet }}</td></tr>{% endfor %}
+  </tbody>
+</table>
 
 <h2>Workshops Organised</h2>
 <ul class="news">
@@ -32,22 +51,3 @@ classes: wide
   <li><b>Jun 2019</b> · Family and labour economics (with M Francesconi); Advances in applied microeconomics, ESRC–MiSoC (with A Delavande)</li>
   <li><b>Aug 2018</b> · Public health, Gothenburg (scientific organiser, with A Lindskog and J Vecci)</li>
 </ul>
-
-<h2>Blogs, Briefs and Videos</h2>
-<table class="dtable">
-  <thead><tr><th>Date</th><th>Piece</th><th>Outlet</th></tr></thead>
-  <tbody>
-  {% for b in site.data.media %}<tr><td class="num">{{ b.date }}</td><td><a href="{{ b.url }}">{{ b.title }}</a></td><td>{{ b.outlet }}</td></tr>{% endfor %}
-  </tbody>
-</table>
-
-<h2>Invited Keynotes</h2>
-{% assign talks = site.talks | sort: "date" | reverse %}
-{% assign years = talks | map: "date" | map: "year" %}
-{% assign prev = "" %}
-{% for t in talks %}
-  {% assign y = t.date | date: "%Y" %}
-  {% if y != prev %}{% unless prev == "" %}</tbody></table>{% endunless %}<div class="year">{{ y }}</div><table class="dtable ktable"><colgroup><col class="k1"><col><col class="k3"></colgroup><tbody>{% assign prev = y %}{% endif %}
-  <tr><td class="num">{{ t.date | date: "%b" }}</td><td>{{ t.title }}</td><td class="muted">{{ t.location }}</td></tr>
-{% endfor %}
-</tbody></table>

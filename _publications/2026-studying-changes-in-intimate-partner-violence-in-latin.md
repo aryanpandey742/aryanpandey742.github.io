@@ -1,5 +1,5 @@
 ---
-title: 'Studying changes in intimate partner violence in Latin America: A brief report from a panel survey during COVID-19'
+title: 'Studying changes in intimate partner violence in Latin America: a brief report from a panel survey during COVID-19'
 collection: publications
 category: published
 permalink: /publication/studying-changes-in-intimate-partner-violence-in-latin
@@ -9,7 +9,7 @@ coauthors: P Larroulet, F Pino, D Clarke, E Brito
 year: 2026
 topics:
 - vaw
-citation: 'Larroulet P, Pino F, Clarke D et al. (2026). "Studying changes in intimate partner violence in Latin America: A brief report from a panel survey during COVID-19." <i>Journal of Family Violence</i>.'
+citation: 'Larroulet P, Pino F, Clarke D et al. (2026). "Studying changes in intimate partner violence in Latin America: a brief report from a panel survey during COVID-19." <i>Journal of Family Violence</i>.'
 abstract: 'Purpose: Intimate partner violence (IPV) is a significant public health problem in Latin America. However, understanding the scope and dynamics of IPV has been limited by reliance on administrative or cross-sectional data. This limitation became especially problematic during the COVID-19 pandemic, when mobility restrictions likely affected help-seeking and reporting. Drawing on a new panel database, this brief report examines changes in IPV during the COVID-19 pandemic in Chile and describes features of the data and challenges associated with collection under emergency conditions.
 
 

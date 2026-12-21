@@ -195,7 +195,7 @@ a.btn, a.btn:hover { text-decoration: none !important; }
 }
 
 /* Safety net: if the script ever moves menu links into the hidden list, show them anyway */
-.greedy-nav .hidden-links, .greedy-nav .hidden-links.hidden { display: flex !important; position: static !important; flex-wrap: wrap; border: 0; box-shadow: none; background: transparent; padding: 0; margin: 0; }
+.greedy-nav .hidden-links, .greedy-nav .hidden-links.hidden { display: flex !important; position: static !important; flex-wrap: wrap; border: 0; box-shadow: none; background: transparent; padding: 0; margin: 0; visibility: visible !important; opacity: 1 !important; transform: none !important; }
 .greedy-nav .hidden-links li { display: block; list-style: none; }
 .greedy-nav .hidden-links:empty { display: none !important; }
 .greedy-nav .hidden-links a { margin: 0 .9rem; }
@@ -217,4 +217,13 @@ a.btn, a.btn:hover { text-decoration: none !important; }
   .gtable tr { padding: 10px 0; border-bottom: 1px solid var(--sb-line); }
   .gtable td { border: 0; padding: 1px 0; }
   .gtable td[data-l="Funder"]:before, .gtable td[data-l="Role"]:before, .gtable td[data-l="Award"]:before { content: attr(data-l) ": "; color: var(--sb-muted); font-size: 13px; }
+}
+
+/* update-17 */
+.card { background: var(--sb-tint); }
+.intro { max-width: 92ch; }
+.hero p.hero__role { font-size: clamp(26px, 3.1vw, 34px); }
+@media (min-width: 901px) {
+  .hero__in { grid-template-columns: minmax(0, 700px) minmax(240px, 1fr); }
+  .hero__photo { width: 240px; justify-self: center; }
 }
