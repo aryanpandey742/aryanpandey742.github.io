@@ -199,3 +199,22 @@ a.btn, a.btn:hover { text-decoration: none !important; }
 .greedy-nav .hidden-links li { display: block; list-style: none; }
 .greedy-nav .hidden-links:empty { display: none !important; }
 .greedy-nav .hidden-links a { margin: 0 .9rem; }
+
+/* Short section introductions */
+.intro { border-left: 3px solid var(--sb-accent); padding: 4px 0 4px 18px; margin: 0 0 28px; max-width: 78ch; }
+.intro p { font-size: 17px; line-height: 1.65; margin: 0; }
+.reveal { opacity: 1; transform: none; }
+.js .reveal.pending { opacity: 0; transform: translateY(14px); }
+.js .reveal.shown { opacity: 1; transform: none; transition: opacity .7s ease, transform .7s ease; }
+@media (prefers-reduced-motion: reduce) { .js .reveal.pending { opacity: 1; transform: none; } .js .reveal.shown { transition: none; } }
+
+/* Grants table: coauthors in a smaller line under the title */
+.gtable .gwith { display: block; font-size: 13px; color: var(--sb-muted); margin-top: 2px; }
+.gtable td.gamt { white-space: nowrap; }
+@media (max-width: 700px) {
+  .gtable thead { display: none; }
+  .gtable, .gtable tbody, .gtable tr, .gtable td { display: block; width: auto; }
+  .gtable tr { padding: 10px 0; border-bottom: 1px solid var(--sb-line); }
+  .gtable td { border: 0; padding: 1px 0; }
+  .gtable td[data-l="Funder"]:before, .gtable td[data-l="Role"]:before, .gtable td[data-l="Award"]:before { content: attr(data-l) ": "; color: var(--sb-muted); font-size: 13px; }
+}

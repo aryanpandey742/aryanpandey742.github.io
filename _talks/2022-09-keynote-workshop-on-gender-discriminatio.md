@@ -1,9 +1,9 @@
 ---
-title: 'Keynote, Workshop on Gender Discrimination: Cultural Origins and Lab Evidence'
+title: 'Keynote, Workshop on Gender Discrimination: Cultural Origins and Lab Evidence, University of Bergamo'
 collection: talks
 type: 'Keynote'
 permalink: /talks/2022-09-keynote-workshop-on-gender-discriminatio
-venue: 'University of Bergamo'
-date: 2022-09-01
-location: 'University of Bergamo'
+venue: 'Bergamo'
+date: 2022-09-23
+location: 'Bergamo'
 ---

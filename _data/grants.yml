@@ -1,81 +1,50 @@
-# Grants shown on the Projects page.
-- period: '2021–2026'
-  project: 'The economics of violence against women'
-  funder: 'European Research Council Advanced Grant'
-  role: 'Principal Investigator'
-  amount: '€2.5m'
-- period: '2024–2029'
-  project: 'Mental health, crime and public safety'
-  funder: 'CAGE ESRC Research Centre, Warwick'
-  role: 'Co-I, Wellbeing strand co-lead'
-  amount: 'c. £7m'
-- period: '2027–2030'
-  project: 'Maternal wellbeing and the economics of intergenerational disadvantage'
-  funder: 'Australian Research Council Discovery Grant'
-  role: 'Co-I'
-  amount: '$606k'
-- period: '2026–2030'
-  project: 'Labor market power, institutional structures and social consequences'
-  funder: 'Norwegian Research Council (FRIPRO)'
-  role: 'Co-I'
-  amount: '$1.2m'
-- period: '2025–2030'
-  project: 'Maternity care'
-  funder: 'NIHR Maternity Challenge Consortium'
-  role: 'Named collaborator'
-  amount: '£50m consortium'
-- period: '2025–2027'
-  project: 'Postpartum depression and employment'
-  funder: 'Rockwool Foundation'
-  role: 'Co-I'
-  amount: ''
-- period: '2025–2027'
-  project: 'Teacher effectiveness: an intervention on bonding with students'
-  funder: 'J-PAL Learning for All Initiative'
-  role: 'PI'
-  amount: '$76k'
-- period: '2025–2026'
-  project: 'Incentives for firms to hire disadvantaged groups'
-  funder: 'J-PAL Europe ESII Initiative'
-  role: 'Co-PI'
-  amount: '€50k'
-- period: '2022–2025'
-  project: 'Risk and resilience: multigenerational effects of a maternal depression intervention'
-  funder: 'NIH R01'
-  role: 'Co-I'
-  amount: '$2.1m'
-- period: '2020–2025'
-  project: 'Early life adversities and the emergence of risk and resilience'
-  funder: 'NIH R01'
-  role: 'Co-I'
-  amount: '$3.3m'
-- period: '2019–2024'
-  project: 'Families'
-  funder: 'ESRC Centre on Micro-Social Change (MiSoC), Essex'
-  role: 'Co-I, Families theme leader'
-  amount: '£7.7m'
-- period: '2015–2022'
-  project: 'Health and human rights'
-  funder: 'ESRC Human Rights, Big Data & Technology'
-  role: 'Co-I, Health & Human Rights theme leader'
-  amount: '£5m'
-- period: '2021–2023'
-  project: 'Abortion and domestic violence'
-  funder: 'Forte, Sweden'
-  role: 'Named researcher'
-  amount: 'SEK 3.2m'
-- period: '2019–2022'
-  project: 'The psychology of poverty'
-  funder: 'Swedish Research Council'
-  role: 'Co-I'
-  amount: '€495k'
-- period: '2019–2020'
-  project: 'Intimate partner violence interventions in Brazil'
-  funder: 'Innovations for Poverty Action'
-  role: 'Co-PI'
-  amount: '$178k'
-- period: '2016–2018'
-  project: 'Welfare dependence and poverty traps'
-  funder: 'British Academy Sustainable Development Programme'
-  role: 'PI'
-  amount: '£311k'
+# All grants, newest first. Source: Sonia's CV (December 2026).
+# Fields: period, project, funder, role, amount, with (coauthors, optional), note (optional)
+- {period: "2027–2030", project: "Maternal wellbeing and the economics of intergenerational disadvantage", funder: "Australian Research Council, Discovery Grant", role: "Co-I", amount: "$605,742", with: "V Baranov, P Biroli, M Carias, J Maselko"}
+- {period: "2026–2030", project: "Labor market power, institutional structures, and social consequences", funder: "Norwegian Research Council, FRIPRO", role: "Co-I", amount: "$1.2m", with: "M Bhuller, S Dodini, K Løken, A Willén"}
+- {period: "2025–2030", project: "Maternity Challenge Consortium", funder: "NIHR (UK)", role: "Named collaborator", amount: "£50m (Warwick share TBC)"}
+- {period: "2025–2027", project: "Postpartum depression and employment", funder: "Rockwool Foundation", role: "Co-I", amount: "", with: "M Trandafir, M Daysal, T Zohar"}
+- {period: "2025–2027", project: "Teacher effectiveness: an intervention on bonding with students", funder: "J-PAL (MIT), Learning for All Initiative", role: "PI", amount: "$75,534", with: "B Arold, S Chaudhury, J Vecci"}
+- {period: "2025–2026", project: "Evaluating incentives for firms to hire disadvantaged groups", funder: "J-PAL Europe, ESII initiative", role: "Co-PI", amount: "€50,000", with: "E Rubolino, M Sandi, A Stegmann"}
+- {period: "2024–2029", project: "CAGE ESRC Research Centre, Warwick: Wellbeing strand", funder: "ESRC", role: "Co-I, co-theme leader", amount: "c. £7m", with: "M Draca et al."}
+- {period: "2022–2025", project: "Risk and resilience: Evaluating the multigenerational effect of a psychosocial maternal depression intervention against COVID-19-related stressors", funder: "US National Institutes of Health (NIH), R01", role: "Co-I", amount: "$2.1m", with: "V Baranov, J Maselko et al."}
+- {period: "2022–2023", project: "The gender wage gap and pro-female labour market policies: Evidence from Italian administrative data", funder: "Italian Social Security Institute (INPS)", role: "Co-I", amount: "€6,000", with: "E Rubolino, R Rathelot"}
+- {period: "2021–2026", project: "The economics of violence against women (Evidence-VAW)", funder: "European Research Council, Advanced Grant", role: "PI", amount: "€2.5m", note: "Awarded 2020; 9.8% success rate"}
+- {period: "2021–2023", project: "Abortion and domestic violence", funder: "Forte (Sweden)", role: "Named researcher", amount: "SEK 3.2m"}
+- {period: "2021–2022", project: "Understanding the impacts of Covid-19 on domestic violence in Brazil", funder: "Sexual Violence Research Initiative (SVRI)", role: "Co-I", amount: "$126,000", with: "J Carvalho, J Vecci et al.", note: "2% success rate"}
+- {period: "2020–2025", project: "Early life adversities and the emergence of risk and resilience: a longitudinal study of child development", funder: "US National Institutes of Health (NIH), R01", role: "Co-I", amount: "$3.3m", with: "J Maselko et al."}
+- {period: "2020–2023", project: "Evaluating complex interventions (withdrawn under FCO budget cuts)", funder: "CEDIL", role: "Co-I", amount: "£1m", with: "J Maselko et al."}
+- {period: "2020–2021", project: "Impacts of Covid-19 on domestic violence: Evidence from administrative data leveraging rolling quarantines in Chile", funder: "NBER Gender in the Economy Study Group", role: "Co-PI", amount: "$20,000", with: "E Britto, D Clarke, P Philippi, F Pino", note: "4% success rate"}
+- {period: "2020–2021", project: "Covid-19 and social distancing: impact on domestic violence and gender inequality", funder: "Chilean National Agency for Research and Development (ANID)", role: "Co-PI", amount: "£46,500", with: "E Britto, D Clarke, P Philippi, F Pino"}
+- {period: "2020", project: "The dynamics of women's work: Routes to economic and social empowerment", funder: "GCRF Essex", role: "PI", amount: "£4,848", with: "M F Sierra"}
+- {period: "2019–2024", project: "Centre on Micro-Social Change (MiSoC), Essex: Families theme", funder: "ESRC", role: "Co-I, theme leader", amount: "£7.7m", with: "E Delbono et al."}
+- {period: "2019–2022", project: "The psychology of poverty", funder: "Swedish Research Council", role: "Co-I", amount: "€495,000", with: "P Martinsson, J Vecci et al."}
+- {period: "2019–2020", project: "Addressing intimate partner violence: Evaluating interventions with male perpetrators vs female victims in Brazil", funder: "Innovations for Poverty Action", role: "Co-PI", amount: "$177,500", with: "P Biroli, J Carvalho, K Morsink, J Vecci"}
+- {period: "2019–2020", project: "Using geocoded big data to identify causal links between infectious diseases and child developmental outcomes", funder: "Grand Challenges Explorations", role: "Co-I", amount: "$95,900", with: "R Rocha"}
+- {period: "2019", project: "The long run effects of climatic extremes on mental and physical health: Evidence from the UK", funder: "Eastern Arc Facilitation Fund", role: "Co-I", amount: "£9,582", with: "I Clots-Figueras, J Gomes"}
+- {period: "2018–2021", project: "Understanding and preventing domestic violence in Brazil", funder: "Alderbert Foundation (Sweden)", role: "Co-I", amount: "€50,000", with: "J Vecci, J Carvalho"}
+- {period: "2018–2019", project: "Restricting access to health services: citizens' rights and the effects of denying medical care in Colombia", funder: "GCRF Essex", role: "PI", amount: "£4,920", with: "M F Sierra"}
+- {period: "2017–2018", project: "Behavioural insights for evidence-based policy making to address domestic violence", funder: "British Academy, Small Grant", role: "PI", amount: "£10,000", with: "P Nolen"}
+- {period: "2016–2019", project: "Hospitalization and mortality under the new policy on emergency care in Brazil", funder: "British Academy, Newton Advanced Fellowship", role: "Co-I", amount: "£84,155", with: "R Rocha"}
+- {period: "2016–2018", project: "Welfare dependence and poverty traps", funder: "British Academy, Sustainable Development Programme", role: "PI", amount: "£311,179", with: "R Rocha"}
+- {period: "2016–2018", project: "Impacts of information on health status on health-related behaviours: Evidence from a quasi-experiment in the UKHLS", funder: "ESRC", role: "Co-I", amount: "£200,000", with: "A Delavande, P Fisher, J James"}
+- {period: "2016–2018", project: "Religion of politicians and voters in India", funder: "International Growth Centre", role: "PI", amount: "£20,000", with: "I Clots-Figueras, L Iyer"}
+- {period: "2016–2017", project: "Women legislators and economic growth", funder: "International Growth Centre (DFID)", role: "PI", amount: "£20,000", with: "T Baskaran, B Min, Y Uppal"}
+- {period: "2015–2022", project: "Human Rights, Big Data and Technology Project: Health and Human Rights theme", funder: "ESRC, Large Grant (Essex Human Rights Centre)", role: "Co-I, theme leader", amount: "£5m"}
+- {period: "2015–2016", project: "Inequalities in access to health and the role of the Unified Health System in Brazil", funder: "RCUK–CONFAP Newton Fund", role: "PI", amount: "£73,000", with: "R Soares, R Rocha"}
+- {period: "2014–2019", project: "Centre on Micro-Social Change (MiSoC), Essex", funder: "ESRC, Centre Grant", role: "Co-Director, Co-I", amount: "£5m"}
+- {period: "2013–2016", project: "Evaluation of lifecourse consequences of policy innovations in health", funder: "Bank of Sweden", role: "Co-I", amount: "£250,000", with: "M Karlsson, T Nilsson"}
+- {period: "2012–2014", project: "Early life risk factors for cognitive development and human capital (hosted at UPenn by J Behrman)", funder: "Grand Challenges Canada, consortium", role: "Co-PI", amount: "$3m"}
+- {period: "2012–2014", project: "Follow-up of a randomized control trial on maternal depression treatment and children's cognitive and non-cognitive skills in Pakistan", funder: "Grand Challenges Canada", role: "Co-I", amount: "$880,000"}
+- {period: "2012", project: "Religious political identity and public policy choices", funder: "International Growth Centre", role: "PI", amount: "£10,000", with: "L Iyer, I Clots-Figueras, G Cassan"}
+- {period: "2011–2013", project: "Fertility and next generation consequences of the introduction of universal primary education in Nigeria", funder: "Nuffield Foundation", role: "PI", amount: "£15,000", with: "U Osili"}
+- {period: "2010–2011", project: "Politician identity and policy implementation", funder: "International Growth Centre", role: "PI", amount: "£15,000", with: "L Iyer, I Clots-Figueras"}
+- {period: "2010–2011", project: "The demand for environmental quality: The role of culture and information", funder: "Water Strategic Fund, University of Bristol", role: "PI", amount: "£6,000", with: "S Gundry (Engineering, Bristol)"}
+- {period: "2010–2011", project: "Short and medium-run returns of early life exposure to clean water programs: Evidence from Mexico", funder: "Water Strategic Fund, University of Bristol", role: "PI", amount: "£7,000", with: "A Venkataramani"}
+- {period: "2006–2013", project: "Centre for Market and Public Organisation (CMPO), Bristol", funder: "ESRC, Centre Grant", role: "Co-I", amount: "£5m"}
+- {period: "2006–2008", project: "Religion and mortality", funder: "ESRC–DFID", role: "PI", amount: "£119,000"}
+- {period: "2004–2006", project: "Sibling death clustering in India", funder: "ESRC", role: "Co-I", amount: "£45,000", with: "W Arulampalam"}
+- {period: "2000–2004", project: "Welfare provisioning under the English poor laws: Lessons for pro-poor growth today", funder: "DFID", role: "PI", amount: "£157,000", with: "R M Smith"}
+- {period: "1997–2000", project: "Child labour in developing countries", funder: "ESRC", role: "Co-I", amount: "£90,000", with: "C Heady"}
+- {period: "1996–1999", project: "Child labour in Pakistan and Ghana", funder: "DFID", role: "Co-I", amount: "£60,000", with: "C Heady"}
+- {period: "1996–1998", project: "Trade liberalisation and labour markets in Mauritius and India (Oxford–Bristol–Nottingham consortium)", funder: "DFID", role: "", amount: "£50,000", with: "University of Nottingham"}

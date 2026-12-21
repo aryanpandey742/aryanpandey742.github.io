@@ -2,24 +2,35 @@
 layout: archive
 title: "Projects & Grants"
 permalink: /projects/
-author_profile: true
+author_profile: false
+classes: wide
 ---
 {% include base_path %}
-<p class="lead">Over twenty years I have been PI or Co-I on research awards worth about £52 million, including ESRC centre grants, the ERC, NIH and the Gates Foundation.</p>
+<div class="intro reveal">
+  <p>I am Principal Investigator on a European Research Council Advanced Grant on the economics of violence against women, and Co-Investigator on the CAGE ESRC Research Centre at Warwick, where I co-lead the Wellbeing theme. I am also PI, Co-I or a named collaborator on a series of Gates Foundation and NIH funded projects on maternal depression and child development (see the <a href="https://www.bachpanstudy.com/study-team-1">Bachpan study</a>). Over twenty years I have been PI or Co-I on research awards worth about £52 million.</p>
+</div>
 
 <div class="feature">
   <h2>The Economics of Violence Against Women</h2>
-  <p>European Research Council Advanced Grant, €2.5m, 2021–2026 · Principal Investigator</p>
-  <p>The project produces causal evidence on reporting systems, justice institutions, behaviour change and women's political mobilisation, using natural experiments, field and lab experiments, and administrative data. Projects cover workplace sexual harassment and domestic violence in Europe, the Americas and India.</p>
+  <p>European Research Council Advanced Grant (Panel SH1), €2.5m, 2021–2026 · Principal Investigator</p>
+  <p>Violence against women (VAW) is both a cause of and a manifestation of gender inequality, yet it has drawn significantly less intellectual curiosity from economists than aspects of gender inequality such as the pay gap. VAW generates significant constraints on women’s lives, with spillovers for society, the economy and the next generation.</p>
+  <p>This project investigates institutional designs that encourage women to report VAW and that deliver justice on VAW; the role of information and support in inducing behavioural change among men and women; the likely value of policies addressing proximate causes; and the potential of women’s political mobilisation.</p>
+  <p><a class="btn btn--primary" href="https://warwick.ac.uk/fac/soc/economics/research/research-impact/evidence-vaw/">Project website (Evidence-VAW)</a></p>
   <h3 class="feature__sub">Papers from the Project</h3>
   {% assign sorted = site.publications | sort: "date" | reverse %}
   {% for p in sorted %}{% if p.topics contains "vaw" and p.year >= 2021 %}{% include paper.html paper=p %}{% endif %}{% endfor %}
 </div>
 
-<h2>Selected Grants</h2>
-<table class="dtable">
-  <thead><tr><th>Period</th><th>Project</th><th>Funder</th><th>Role</th><th>Award</th></tr></thead>
+<h2>Grants</h2>
+<table class="dtable gtable">
+  <thead><tr><th>Years</th><th>Project</th><th>Funder</th><th>Role</th><th>Award</th></tr></thead>
   <tbody>
-  {% for g in site.data.grants %}<tr><td class="num">{{ g.period }}</td><td>{{ g.project }}</td><td>{{ g.funder }}</td><td>{{ g.role }}</td><td>{{ g.amount }}</td></tr>{% endfor %}
+  {% for g in site.data.grants %}<tr>
+    <td class="num" data-l="Years">{{ g.period }}</td>
+    <td data-l="Project">{{ g.project }}{% if g.with %}<span class="gwith">with {{ g.with }}</span>{% endif %}{% if g.note %}<span class="gwith">{{ g.note }}</span>{% endif %}</td>
+    <td data-l="Funder">{{ g.funder }}</td>
+    <td data-l="Role">{{ g.role }}</td>
+    <td data-l="Award" class="gamt">{{ g.amount }}</td>
+  </tr>{% endfor %}
   </tbody>
 </table>

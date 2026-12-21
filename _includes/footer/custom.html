@@ -68,3 +68,16 @@ document.addEventListener("click", function (e) {
 </script>
 
 <!-- end custom footer snippets -->
+<script>
+(function () {
+  var els = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window) || !els.length) return;
+  var io = new IntersectionObserver(function (ents) {
+    ents.forEach(function (e) { if (e.isIntersecting) { e.target.classList.remove("pending"); e.target.classList.add("shown"); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  els.forEach(function (el) {
+    if (el.getBoundingClientRect().top < window.innerHeight) return;
+    el.classList.add("pending"); io.observe(el);
+  });
+})();
+</script>
