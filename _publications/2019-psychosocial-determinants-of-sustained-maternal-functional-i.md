@@ -1,0 +1,19 @@
+---
+title: 'Psychosocial determinants of sustained maternal functional impairment: Longitudinal findings from a pregnancy-birth cohort study in rural Pakistan'
+collection: publications
+category: published
+outside_economics: true
+permalink: /publication/psychosocial-determinants-of-sustained-maternal-functional-i
+date: 2019-11-01
+venue: PLOS ONE
+coauthors: A Hagaman, JA Gallis, V Baranov, EL Turner et al.
+year: 2019
+topics:
+- mh
+abstract: 'Function is an important marker of health throughout the life course, however, in low-and-middle-income-countries, little is known about the burden of functional impairment as women transition from pregnancy to the first year post-partum. Leveraging longitudinal data from 960 women participating in the Share Child Cohort in Pakistan, this study sought to (1) characterize functional trajectories over time among women in their perinatal period and (2) assess predictors of chronic poor functioning following childbirth. We used a group-based trajectory modeling approach to examine maternal patterns of function from the third trimester of pregnancy through 12 months post-partum. Three trajectory groups were found: persistently well-functioning (51% of women), poor functioning with recovery (39% of women), and chronically poor functioning (10% of women). When compared to mothers in the highest functioning group, psychosocial characteristics (e.g., depression, stress, and serious life events) were significantly associated with sustained poor functioning one-year following child-birth. Mothers living in nuclear households were more likely to experience chronic poor functioning. Higher education independently predicted maternal function recovery, even when controlling for psychosocial characteristics. Education, above and beyond socio-economic assets, appears to play an important protective role in maternal functional trajectories following childbirth. Public health implications related to maternal function and perinatal mental health are discussed.'
+citation: 'S Bhalotra, A Hagaman, JA Gallis, V Baranov, EL Turner et al. (2019). "Psychosocial determinants of sustained maternal functional impairment: Longitudinal findings from a pregnancy-birth cohort study in rural Pakistan." <i>PLOS ONE</i>.'
+journal_url: https://doi.org/10.1371/journal.pone.0225163
+journal_label: Paper
+---
+
+Function is an important marker of health throughout the life course, however, in low-and-middle-income-countries, little is known about the burden of functional impairment as women transition from pregnancy to the first year post-partum. Leveraging longitudinal data from 960 women participating in the Share Child Cohort in Pakistan, this study sought to (1) characterize functional trajectories over time among women in their perinatal period and (2) assess predictors of chronic poor functioning following childbirth. We used a group-based trajectory modeling approach to examine maternal patterns of function from the third trimester of pregnancy through 12 months post-partum. Three trajectory groups were found: persistently well-functioning (51% of women), poor functioning with recovery (39% of women), and chronically poor functioning (10% of women). When compared to mothers in the highest functioning group, psychosocial characteristics (e.g., depression, stress, and serious life events) were significantly associated with sustained poor functioning one-year following child-birth. Mothers living in nuclear households were more likely to experience chronic poor functioning. Higher education independently predicted maternal function recovery, even when controlling for psychosocial characteristics. Education, above and beyond socio-economic assets, appears to play an important protective role in maternal functional trajectories following childbirth. Public health implications related to maternal function and perinatal mental health are discussed.

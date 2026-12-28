@@ -33,11 +33,10 @@ layout: default
     <div class="stat"><b>{{ gs.citations }}</b><span>Citations</span></div>
     <div class="stat"><b>{{ gs.h_index }}</b><span>h-index</span></div>
     <div class="stat"><b>{{ gs.i10_index }}</b><span>i10-index</span></div>
-    <p class="stats__note">Google Scholar, {{ gs.as_of }}</p>
   </div>
 
   <section>
-    <div class="sechead"><h2>Recent Papers <small>(from 2026)</small></h2><a class="sechead__more" href="{{ base_path }}/research/">All research &rarr;</a></div>
+    <div class="sechead"><h2>Recent Papers</h2><a class="sechead__more" href="{{ base_path }}/research/">All research &rarr;</a></div>
     {% for slug in site.data.recent_papers %}
       {% assign link = "/publication/" | append: slug %}
       {% assign p = pubs | where: "permalink", link | first %}

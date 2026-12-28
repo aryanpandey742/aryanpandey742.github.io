@@ -3,7 +3,10 @@
 {% assign cut = site.older_wp_before %}
 {% assign grp_title = site.publication_category[include.key].title %}
 {% case include.key %}
-{% when "working" %}{% assign grp = include.list | where: "category", "working" | where_exp: "q", "q.year >= cut" %}
+{% when "recent" %}
+  {% assign grp_title = "Recent Work" %}
+  {% assign wip = include.list | where: "category", "progress" %}
+  {% assign grp = include.list | where: "category", "working" | where_exp: "q", "q.year >= cut" | concat: wip %}
 {% when "published" %}
   {% assign older = include.list | where: "category", "working" | where_exp: "q", "q.year < cut" %}
   {% assign grp = include.list | where: "category", "published" | where_exp: "q", "q.outside_economics != true" | concat: older | sort: "date" | reverse %}

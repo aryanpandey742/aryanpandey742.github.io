@@ -60,14 +60,11 @@ h1, h2, h3, .page__title, .archive__subtitle { font-family: var(--sb-serif); fon
 .stats--plain { grid-template-columns: repeat(5, 1fr); }
 .stats--plain .stat:hover { background: none; }
 .stats--plain .stat:nth-child(3) { border-right: 0; }
-.stats__note { grid-column: 4 / 6; align-self: end; margin: 0; padding: 28px 20px; color: var(--sb-muted); font-size: 14px; text-align: right; }
 @media (max-width: 860px) {
   .stats--plain { grid-template-columns: repeat(3, 1fr); }
   .stats--plain .stat { padding: 20px 12px; }
   .stats--plain .stat b { font-size: 32px; }
-  .stats__note { grid-column: 1 / -1; padding: 0 12px 16px; text-align: left; }
 }
-.sechead h2 small { font-size: .6em; color: var(--sb-muted); }
 .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
 .card { border: 1px solid var(--sb-line); border-radius: 6px; padding: 20px; }
 .card h3 { margin-top: 0; font-family: var(--sb-serif); font-weight: 400; }
