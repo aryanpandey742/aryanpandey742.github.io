@@ -36,6 +36,9 @@ layout: default
         
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif page.collection == 'publications' %}
+          {% assign yr = page.year | append: "" %}{% assign showyr = true %}{% if page.category == "progress" or page.venue contains yr %}{% assign showyr = false %}{% endif %}
+          <p><i>{{ page.venue }}</i>{% if showyr %}{% if page.venue != "" %}, {% endif %}{{ yr }}{% endif %}{% if page.status_note %} ({{ page.status_note }}){% endif %}</p>
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}

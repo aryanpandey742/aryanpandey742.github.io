@@ -2,9 +2,10 @@
 {% include base_path %}
 {% assign p = include.paper %}
 <div class="paper">
-  <div class="paper__title"><a href="{{ base_path }}{{ p.url }}">{{ p.title }}</a>{% if p.status_note %}<span class="tag{% if p.status_note == 'NEW' %} tag--new{% endif %}">{{ p.status_note }}</span>{% endif %}</div>
+  <div class="paper__title"><a href="{{ base_path }}{{ p.url }}">{{ p.title }}</a>{% if p.status_note %}<span class="tag">{{ p.status_note }}</span>{% endif %}</div>
   {% if p.coauthors != "" %}<div class="paper__authors">with {{ p.coauthors }}</div>{% endif %}
-  <div class="paper__venue">{% if p.venue != "" %}{{ p.venue }}{% if p.category != "progress" %}, {% endif %}{% endif %}{% if p.category != "progress" %}{{ p.year }}{% endif %}</div>
+  {% assign yr = p.year | append: "" %}{% assign showyr = true %}{% if p.category == "progress" or p.venue contains yr %}{% assign showyr = false %}{% endif %}
+  <div class="paper__venue">{{ p.venue }}{% if showyr %}{% if p.venue != "" %}, {% endif %}{{ yr }}{% endif %}</div>
   <div class="paper__chips">{% for k in p.topics %}<a class="chip" href="{{ base_path }}/research/#{{ k }}">{{ site.data.topics[k].name }}</a>{% endfor %}</div>
   <div class="paper__links">
     {% if p.abstract %}<button type="button" class="absbtn" aria-expanded="false">Abstract</button>{% endif %}

@@ -11,7 +11,6 @@ status_note: R&R, Review of Economics and Statistics
 topics:
 - mh
 - lab
-highlight: true
 links:
 - label: IFS summary
   url: https://ifs.org.uk/publications/postpartum-depression-and-motherhood-penalty

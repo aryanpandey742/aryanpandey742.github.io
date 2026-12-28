@@ -2,6 +2,7 @@
 title: 'The Citizens Survey 2022-23: a household-level dataset on Universal Health Coverage in India'
 collection: publications
 category: published
+outside_economics: true
 permalink: /publication/the-citizens-survey-2022-23-a-household-level-dataset-o
 date: '2026-03-01 00:00:00'
 venue: Scientific Data

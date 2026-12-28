@@ -7,10 +7,8 @@ date: 2026-06-01 23:06:00
 venue: CAGE WP 765, revised December 2026
 coauthors: M Daysal, M Trandafir
 year: 2026
-status_note: NEW
 topics:
 - mh
-highlight: true
 links:
 - label: IFS summary
   url: https://ifs.org.uk/publications/antidepressant-treatment-childhood

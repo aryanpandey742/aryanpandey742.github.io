@@ -2,6 +2,7 @@
 title: Does Treating Maternal Depression Affect Maternal and Child Hypothalamic Pituitary Adrenal Axis Activity? Six-Year Follow-Up of a Cluster Randomized Trial in Rural Pakistan
 collection: publications
 category: published
+outside_economics: true
 permalink: /publication/does-treating-maternal-depression-affect-maternal-and-c
 date: '2026-10-01 00:00:00'
 venue: Stress and Health

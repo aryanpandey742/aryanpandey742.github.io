@@ -2,6 +2,7 @@
 title: US presidential party switches are mirrored in global maternal mortality
 collection: publications
 category: published
+outside_economics: true
 permalink: /publication/us-presidential-party-switches-are-mirrored-in-global-matern
 date: 2026-06-01 23:53:00
 venue: British Medical Journal

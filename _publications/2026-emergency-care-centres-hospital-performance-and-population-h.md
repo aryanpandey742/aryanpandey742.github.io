@@ -9,7 +9,6 @@ coauthors: L Nunes, R Rocha
 year: 2026
 topics:
 - hp
-highlight: true
 links:
 - label: IFS summary
   url: https://ifs.org.uk/publications/emergency-care-centers-hospital-performance-and-population-health

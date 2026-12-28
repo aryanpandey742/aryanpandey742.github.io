@@ -2,6 +2,7 @@
 title: 'Studying changes in intimate partner violence in Latin America: a brief report from a panel survey during COVID-19'
 collection: publications
 category: published
+outside_economics: true
 permalink: /publication/studying-changes-in-intimate-partner-violence-in-latin
 date: '2026-02-01 00:00:00'
 venue: Journal of Family Violence

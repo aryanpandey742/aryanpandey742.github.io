@@ -2,6 +2,7 @@
 title: 'Longitudinal maternal depression and child mental health from pregnancy to child age 7: a study of three life course frameworks'
 collection: publications
 category: published
+outside_economics: true
 permalink: /publication/longitudinal-maternal-depression-and-child-mental-healt
 date: '2026-06-01 00:00:00'
 venue: Social Psychiatry and Psychiatric Epidemiology

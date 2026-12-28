@@ -1,0 +1,14 @@
+{% comment %} Splits a list of papers (include.list) into the Research page headings.
+   Returns the papers for include.key in grp, and the heading in grp_title. {% endcomment %}
+{% assign cut = site.older_wp_before %}
+{% assign grp_title = site.publication_category[include.key].title %}
+{% case include.key %}
+{% when "working" %}{% assign grp = include.list | where: "category", "working" | where_exp: "q", "q.year >= cut" %}
+{% when "published" %}
+  {% assign older = include.list | where: "category", "working" | where_exp: "q", "q.year < cut" %}
+  {% assign grp = include.list | where: "category", "published" | where_exp: "q", "q.outside_economics != true" | concat: older | sort: "date" | reverse %}
+{% when "outside" %}
+  {% assign grp_title = "Publications Outside Economics" %}
+  {% assign grp = include.list | where: "category", "published" | where: "outside_economics", true %}
+{% else %}{% assign grp = include.list | where: "category", include.key %}
+{% endcase %}

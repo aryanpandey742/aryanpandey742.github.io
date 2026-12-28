@@ -9,7 +9,6 @@ coauthors: D Clarke, A Venkataramani
 year: 2026
 topics:
 - ch
-highlight: true
 links:
 - label: IFS summary
   url: https://ifs.org.uk/publications/long-run-economic-effects-medical-innovation-and-role-opportunities

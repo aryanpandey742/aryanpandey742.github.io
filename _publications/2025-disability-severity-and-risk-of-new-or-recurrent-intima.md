@@ -2,6 +2,7 @@
 title: Disability severity and risk of new or recurrent intimate partner violence – evidence from a cohort study in rural Pakistan
 collection: publications
 category: published
+outside_economics: true
 permalink: /publication/disability-severity-and-risk-of-new-or-recurrent-intima
 date: '2025-01-01 00:00:00'
 venue: Disability and Health Journal

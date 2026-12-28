@@ -97,9 +97,12 @@ publication_category:
     title: 'Chapters & Reviews'
 
 # Order of sections on the Research page (Home keeps the order above)
+# Working papers from before this year are listed under Publications, by date
+older_wp_before: 2025
 research_order:
   - working
   - published
+  - outside
   - progress
   - chapters
 

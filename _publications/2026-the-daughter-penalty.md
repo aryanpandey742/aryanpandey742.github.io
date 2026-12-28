@@ -9,7 +9,6 @@ coauthors: D Clarke, A Nazarova
 year: 2026
 topics:
 - lab
-highlight: true
 links:
 - label: IFS summary
   url: https://ifs.org.uk/publications/daughter-penalty

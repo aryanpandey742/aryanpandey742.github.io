@@ -9,7 +9,6 @@ coauthors: B Weidmann, J Vecci, F Said, A Adhvaryu, A Nyshadham, J Tamayo, D Dem
 year: 2026
 topics:
 - mgt
-highlight: true
 links:
 - label: IFS summary
   url: https://ifs.org.uk/publications/how-do-you-identify-good-manager
