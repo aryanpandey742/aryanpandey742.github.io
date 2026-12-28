@@ -36,7 +36,7 @@ layout: default
   </div>
 
   <section>
-    <div class="sechead"><h2>Recent Papers</h2><a class="sechead__more" href="{{ base_path }}/research/">All research &rarr;</a></div>
+    <div class="sechead"><h2>Recent Papers (from 2026)</h2><a class="sechead__more" href="{{ base_path }}/research/">All research &rarr;</a></div>
     {% for slug in site.data.recent_papers %}
       {% assign link = "/publication/" | append: slug %}
       {% assign p = pubs | where: "permalink", link | first %}
