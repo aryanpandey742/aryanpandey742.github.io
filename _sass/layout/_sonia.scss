@@ -121,7 +121,7 @@ h3.status:first-of-type { margin-top: 20px; }
 .dtable th { text-align: left; font-size: 13px; color: var(--sb-muted); border-bottom: 2px solid var(--global-text-color); }
 .dtable td { border-bottom: 1px solid var(--sb-line); vertical-align: top; }
 .dtable td.num { white-space: nowrap; color: var(--sb-accent); font-weight: 600; }
-.feature { background: var(--sb-tint); border-left: 4px solid var(--sb-accent); padding: 8px 24px 16px; margin: 24px 0; }
+.feature { background: var(--sb-tint); padding: 8px 24px 16px; margin: 24px 0; }
 .year { font-family: var(--sb-serif); font-size: 22px; color: var(--sb-accent); margin: 24px 0 4px; }
 
 @media (max-width: 860px) {

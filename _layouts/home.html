@@ -22,9 +22,9 @@ layout: default
 
 <div class="wrap">
   <div class="stats">
-    {% for c in site.publication_category %}
-      {% assign n = pubs | where: "category", c[0] | size %}
-      <a class="stat" href="{{ base_path }}/research/"><b>{{ n }}</b><span>{{ c[1].title }}</span></a>
+    {% for k in site.research_order %}
+      {% include paper-group.html list=pubs key=k %}
+      <a class="stat" href="{{ base_path }}/research/"><b>{{ grp | size }}</b><span>{{ grp_title }}</span></a>
     {% endfor %}
     <a class="stat" href="{{ base_path }}/research/"><b>{{ site.data.topics | size }}</b><span>Research Topics</span></a>
   </div>
